@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "parser_version": 3,
-  "updated_at": "2026-11-29T06:28+08:00",
+  "updated_at": "2026-11-30T06:38+08:00",
   "has_new_items": true,
   "new_platforms": [
     "Pubu"
@@ -22,6 +22,13 @@
           "subtitle": null,
           "period_text": "有效期限2026-11-29 ~ 2026-12-31",
           "url": "https://pubu99select.my.canva.site/pubu2026xmas",
+          "is_new": false
+        },
+        {
+          "title": "漫畫小劇場 Vol. 001",
+          "subtitle": null,
+          "period_text": "有效期限2026-11-29 ~ 2026-12-26",
+          "url": "https://www.pubu.com.tw/campaign/bookfair/manga-bu-wan-vol-001",
           "is_new": true
         },
         {
@@ -281,13 +288,6 @@
       "http_status": 200,
       "error": null,
       "items": [
-        {
-          "title": "11.28-11.29 全館77折起",
-          "subtitle": "消費滿1,000元再9折！",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/leaderboard/month/index",
-          "is_new": false
-        },
         {
           "title": "《設計師一定要懂的基礎印刷學》",
           "subtitle": "11.28-12.28 單書88折，雙書85折",
@@ -562,13 +562,6 @@
           "is_new": false
         },
         {
-          "title": "連載館週年慶 2張優惠券任選",
-          "subtitle": "首週雙十一加碼 精選作品9元",
-          "period_text": null,
-          "url": "https://cp.bookwalker.com.tw/event/2026/20261109_bwserial",
-          "is_new": false
-        },
-        {
           "title": "劇場版 來自深淵 覺醒的神祕",
           "subtitle": "多項優惠立即前往",
           "period_text": null,
@@ -762,13 +755,6 @@
           "subtitle": "單書88折、雙書85折",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/suncolor_20261030",
-          "is_new": false
-        },
-        {
-          "title": "《美味的理由：日本美味的誕生》",
-          "subtitle": "10.30-11.29 單書88折、雙書85折",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/cubepress_261030",
           "is_new": false
         },
         {
