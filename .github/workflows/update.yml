@@ -24,12 +24,7 @@ jobs:
       - name: Install deps
         run: |
           python -m pip install --upgrade pip
-          python -m pip install requests beautifulsoup4 playwright
-          python -c "from playwright.sync_api import sync_playwright; print('Playwright import OK')"
-
-      - name: Install Playwright browser
-        run: |
-          python -m playwright install chromium
+          python -m pip install requests beautifulsoup4
 
       - name: Run python scripts/update.py
         run: |
