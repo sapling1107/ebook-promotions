@@ -59,23 +59,22 @@ https://sapling1107.github.io/ebook-promotions/
   - 完整擷取目前活動頁回應中的可見活動卡片  
   - 不代表爬取 Pubu 全站或其他分頁  
   - Pubu 每日 99 元專區是補充入口，不算活動卡片
-- Kobo  
-  - 部分擷取  
-  - 只擷取指定「本月出版精選」頁面中的明確活動標題連結  
-  - 不是 Kobo 全站活動清單
 
 ### 入口模式
 
+- Kobo  
+  - 保留「Kobo 優惠書展」主入口  
+  - 另提供「Kobo 九九書單」與「Kobo 獨家優惠」
 - Readmoo  
   - 不 fetch、不 parse，不再嘗試擷取活動卡片  
   - 保留官方活動入口  
   - 另提供「每日優惠」補充入口
 - HyRead  
   - 不 fetch、不 parse  
-  - 保留官方活動入口
+  - 保留官方活動入口，另提供「HyRead 週末快閃99」
 - 博客來  
   - 不 fetch、不 parse  
-  - 保留指定官方活動入口
+  - 保留「每日e書99」入口，另提供「博客來電子書館」
 
 ---
 
@@ -91,22 +90,7 @@ https://sapling1107.github.io/ebook-promotions/
 
 > **保留官方入口，讓頁面至少穩定、能用、也不至於誤導。**
 
-所以像 Readmoo、HyRead、博客來，目前就維持入口模式，不執行抓取或解析。
-
----
-
-## 那 Kobo 為什麼只做部分擷取？
-
-Kobo 目前只整理指定「本月出版精選」頁面中明確的活動標題連結：
-
-- 不掃描書卡
-- 不整理價格、作者或購物車內容
-- 不代表 Kobo 全站所有活動
-
-也就是說，Kobo 是部分擷取模式，不是完整活動清單。  
-這樣比較符合頁面結構，也比較不容易抓到書名、價格、購物車按鈕之類的雜訊。
-
-如果一般請求拿不到活動資料，才會使用 Playwright 作為 Kobo 專用 fallback。
+所以像 Kobo、Readmoo、HyRead、博客來，目前就採入口模式，不執行抓取或解析。
 
 ---
 
@@ -116,12 +100,9 @@ Kobo 目前只整理指定「本月出版精選」頁面中明確的活動標題
 - 使用 GitHub Actions 定期執行  
 - 產生靜態 JSON 與 HTML  
 - 透過 GitHub Pages 發佈  
-- 依平台狀況混合使用：
+- Pubu、BookWalker 的抓取與解析使用：
   - `requests`
   - `BeautifulSoup`
-  - Playwright（只作為 Kobo 的 fallback）
-
-Readmoo、HyRead、博客來採入口模式，不執行抓取或解析。
 
 本專案沒有後端、沒有資料庫，也沒有帳號系統。
 
