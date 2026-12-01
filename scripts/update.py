@@ -17,7 +17,7 @@ from bs4 import BeautifulSoup, Tag
 
 
 SCHEMA_VERSION = 2
-PARSER_VERSION = 3
+PARSER_VERSION = 4
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 OUT_JSON = PROJECT_ROOT / "data" / "deals.json"
 OUT_HTML = PROJECT_ROOT / "index.html"
@@ -59,11 +59,22 @@ PLATFORMS: list[dict[str, Any]] = [
     },
     {
         "platform": "Kobo",
-        "url": "https://www.kobo.com/tw/zh/p/tw-publicationpicks-wkdsale",
-        "mode": "partial",
-        "note": "指定活動頁摘要，只擷取明確的活動標題連結",
-        "parser": "kobo",
-        "extra_links": [],
+        "url": "https://www.kobo.com/zh/blog/booklist_promotion-featured-books",
+        "mode": "entry",
+        "note": "入口模式，提供官方優惠書展與補充入口",
+        "parser": None,
+        "extra_links": [
+            {
+                "label": "Kobo 九九書單",
+                "url": "https://www.kobo.com/zh/blog/tag/%E4%B9%9D%E4%B9%9D%E6%9B%B8%E5%96%AE",
+                "note": "補充入口，不納入活動清單、新活動判定或活動數量",
+            },
+            {
+                "label": "Kobo 獨家優惠",
+                "url": "https://www.kobo.com/zh/blog/booklist_exclusive-bookpromotion",
+                "note": "補充入口，不納入活動清單、新活動判定或活動數量",
+            },
+        ],
     },
     {
         "platform": "Readmoo",
@@ -85,7 +96,13 @@ PLATFORMS: list[dict[str, Any]] = [
         "mode": "entry",
         "note": "入口模式，不使用猜測式 parser",
         "parser": None,
-        "extra_links": [],
+        "extra_links": [
+            {
+                "label": "HyRead 週末快閃99",
+                "url": "https://ebook.hyread.com.tw/Template/store/eventPage.jsp?id=1200",
+                "note": "補充入口，不納入活動清單、新活動判定或活動數量",
+            }
+        ],
     },
     {
         "platform": "博客來",
@@ -93,7 +110,13 @@ PLATFORMS: list[dict[str, Any]] = [
         "mode": "entry",
         "note": "入口模式，不解析商品、榜單或預告",
         "parser": None,
-        "extra_links": [],
+        "extra_links": [
+            {
+                "label": "博客來電子書館",
+                "url": "https://www.books.com.tw/web/ebook",
+                "note": "補充入口，不納入活動清單、新活動判定或活動數量",
+            }
+        ],
     },
 ]
 
@@ -167,38 +190,6 @@ def fetch_html_requests(url: str) -> dict[str, Any]:
     response.raise_for_status()
     response.encoding = response.apparent_encoding or "utf-8"
     return {"text": response.text, "status": status, "fetcher": "requests"}
-
-
-def fetch_html_kobo_playwright(url: str) -> dict[str, Any]:
-    """Kobo-only fallback. Playwright is intentionally imported lazily."""
-    try:
-        from playwright.sync_api import (
-            TimeoutError as PlaywrightTimeoutError,
-            sync_playwright,
-        )
-    except ImportError as exc:
-        raise RuntimeError("Playwright fallback unavailable: package is not installed") from exc
-
-    timeout_ms = 30_000
-    with sync_playwright() as playwright:
-        browser = playwright.chromium.launch(headless=True)
-        context = browser.new_context(
-            user_agent=REQUEST_HEADERS["User-Agent"],
-            locale="zh-TW",
-        )
-        page = context.new_page()
-        try:
-            response = page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
-            page.wait_for_selector("a.primary-heading", timeout=10_000)
-            raw_html = page.content()
-            status = response.status if response is not None else 200
-        except PlaywrightTimeoutError as exc:
-            raise RuntimeError(f"Kobo Playwright timeout after {timeout_ms}ms") from exc
-        finally:
-            context.close()
-            browser.close()
-
-    return {"text": raw_html, "status": status, "fetcher": "playwright"}
 
 
 def extract_pubu_items(raw_html: str, base_url: str) -> dict[str, Any]:
@@ -283,6 +274,8 @@ def _bookwalker_url_parts(url: str) -> tuple[str, str]:
 
 def is_bookwalker_evergreen_entry(title: str, url: str) -> bool:
     normalized_title = normalize_title(title)
+    if normalized_title == "漫讀內容情報局":
+        return True
     hostname, path = _bookwalker_url_parts(url)
 
     expected_titles = _BOOKWALKER_EVERGREEN_PATH_TITLES.get(path)
@@ -336,20 +329,21 @@ def _bookwalker_range_end(start_token: str, end_token: str, today: date) -> date
 
     start_year, start_month, start_day = start_parts
     end_year, end_month, end_day = end_parts
-    if end_year is not None:
-        return _make_bookwalker_date(end_year, end_month, end_day)
-
+    crosses_year = (end_month, end_day) < (start_month, start_day)
+    if start_year is None and end_year is not None:
+        start_year = end_year - crosses_year
     if start_year is not None:
-        inferred_year = start_year + (
-            (end_month, end_day) < (start_month, start_day)
-        )
-        return _make_bookwalker_date(inferred_year, end_month, end_day)
+        if end_year is None:
+            end_year = start_year + crosses_year
+        start_date = _make_bookwalker_date(start_year, start_month, start_day)
+        end_date = _make_bookwalker_date(end_year, end_month, end_day)
+        if start_date and end_date and start_date <= end_date:
+            return end_date
+        return None
 
     intervals: list[tuple[int, date]] = []
     for inferred_start_year in range(today.year - 1, today.year + 2):
-        inferred_end_year = inferred_start_year + (
-            (end_month, end_day) < (start_month, start_day)
-        )
+        inferred_end_year = inferred_start_year + crosses_year
         start_date = _make_bookwalker_date(
             inferred_start_year, start_month, start_day
         )
@@ -388,8 +382,9 @@ def extract_bookwalker_end_date(
 ) -> date | None:
     text = " ".join(value for value in (title, subtitle) if value)
     candidates: list[date] = []
+    ranges = list(_BOOKWALKER_DATE_RANGE_RE.finditer(text))
 
-    for match in _BOOKWALKER_DATE_RANGE_RE.finditer(text):
+    for match in ranges:
         end_date = _bookwalker_range_end(
             match.group("start"), match.group("end"), today
         )
@@ -398,6 +393,11 @@ def extract_bookwalker_end_date(
 
     for pattern in (_BOOKWALKER_PREFIX_END_RE, _BOOKWALKER_SUFFIX_END_RE):
         for match in pattern.finditer(text):
+            if any(
+                match.start() < span.end() and span.start() < match.end()
+                for span in ranges
+            ):
+                continue
             end_date = _bookwalker_deadline(match.group("end"), today)
             if end_date:
                 candidates.append(end_date)
@@ -464,27 +464,9 @@ def extract_bookwalker_items(raw_html: str, base_url: str) -> dict[str, Any]:
     return {"items": items, "found_container": bool(cards)}
 
 
-def extract_kobo_items(raw_html: str, base_url: str) -> dict[str, Any]:
-    soup = BeautifulSoup(raw_html, "html.parser")
-    headings = soup.select("a.primary-heading[href]")
-    items: list[dict[str, Any]] = []
-    seen: set[str] = set()
-
-    for heading in headings:
-        title = clean_text(heading.get_text(" ", strip=True))
-        url = normalize_url(heading.get("href"), base_url)
-        if not title or not url or url in seen:
-            continue
-        seen.add(url)
-        items.append(make_item(title, url))
-
-    return {"items": items, "found_container": bool(headings)}
-
-
 PARSERS: dict[str, Callable[[str, str], dict[str, Any]]] = {
     "pubu": extract_pubu_items,
     "bookwalker": extract_bookwalker_items,
-    "kobo": extract_kobo_items,
 }
 
 
@@ -536,33 +518,6 @@ def scraped_platform_result(config: dict[str, Any]) -> dict[str, Any]:
         request_error = exc
         http_status = get_http_status(exc)
         parse_result = {"items": [], "found_container": False}
-
-    # Kobo alone may use the existing Playwright scope as a fallback. The fallback
-    # is used only when requests failed or yielded no structured activity items.
-    if config["platform"] == "Kobo" and not parse_result["items"]:
-        try:
-            response = fetch_html_kobo_playwright(config["url"])
-            raw_html = response["text"]
-            http_status = response["status"]
-            parse_result = parser(raw_html, config["url"])
-            request_error = None
-        except Exception as fallback_error:
-            errors = []
-            if request_error is not None:
-                errors.append(f"requests: {short_error(request_error)}")
-            errors.append(f"Playwright fallback: {short_error(fallback_error)}")
-            return {
-                "platform": config["platform"],
-                "url": config["url"],
-                "mode": config["mode"],
-                "note": config["note"],
-                "page_title": extract_page_title(raw_html) if raw_html else None,
-                "status": "http_error" if http_status else "fetch_error",
-                "http_status": http_status,
-                "error": "; ".join(errors),
-                "items": [],
-                "extra_links": config["extra_links"],
-            }
 
     if request_error is not None:
         return {
@@ -779,9 +734,12 @@ def render_platform_section(platform: dict[str, Any]) -> str:
         if platform.get("page_title")
         else ""
     )
+    source_label = (
+        "Kobo 優惠書展" if platform["platform"] == "Kobo" else "→ 前往官方活動頁"
+    )
     source_link = (
         f'<p><a href="{escape_text(platform["url"])}" target="_blank" '
-        'rel="noopener noreferrer">→ 前往官方活動頁</a></p>'
+        f'rel="noopener noreferrer">{source_label}</a></p>'
     )
     return "\n".join(
         [
