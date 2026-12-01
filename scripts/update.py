@@ -626,22 +626,72 @@ def render_header() -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>電子書平台活動快照</title>
 <style>
-:root { color-scheme: light; }
-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", Helvetica, Arial, sans-serif; line-height: 1.65; padding: 16px; max-width: 980px; margin: 0 auto; color: #111; }
-h1 { margin: 0 0 8px; }
-h2 { margin: 6px 0; }
+:root {
+  color-scheme: light;
+  --page: #F8F5EF;
+  --card: #FFFFFF;
+  --text: #514238;
+  --accent: #87694B;
+  --muted: #746358;
+  --border: #E6DCD0;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+  padding: 32px 20px;
+  max-width: 1020px;
+  margin: 0 auto;
+  background: var(--page);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+h1 { margin: 0 0 8px; font-size: clamp(1.5rem, 4vw, 2rem); }
+h2 { margin: 0; font-size: 1.25rem; }
 p { margin: 4px 0; }
-.summary { margin-bottom: 16px; }
-.notice { font-size: .85rem; color: #666; margin: 8px 0 10px; }
-.platform { padding: 12px 0; }
-.meta, .status, .item-detail, .extra-note { color: #666; }
-.status-error { color: #b00020; }
-.items { margin: 8px 0 10px 20px; padding: 0; }
-.items li { margin: 7px 0; }
-.new-badge { margin-right: .3em; }
-.extra-links { margin: 8px 0; padding: 10px 14px; background: #f6f7f8; border-radius: 8px; }
-hr { border: 0; border-top: 1px solid #ddd; }
-footer { font-size: .8rem; color: #666; margin-top: 14px; }
+a { color: var(--accent); text-underline-offset: .18em; }
+a:hover { color: var(--text); }
+a:focus { outline: 2px solid var(--accent); outline-offset: 3px; }
+a:focus-visible { outline-width: 3px; }
+.notice, .status, .item-subtitle, .item-period, footer { color: var(--muted); font-size: .875rem; }
+.notice { margin-top: 8px; }
+.platform-nav, .official-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.platform-nav { margin: 16px 0 20px; }
+.platform-nav a, .official-links a {
+  display: inline-block;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 8px 12px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.platform-nav a:hover, .official-links a:hover { background: var(--page); border-color: var(--accent); }
+main { display: grid; gap: 16px; }
+.platform {
+  min-width: 0;
+  padding: 20px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  scroll-margin-top: 12px;
+}
+.status-error { color: #8D3D30; }
+.official-links, .items { list-style: none; padding: 0; }
+.official-links { margin: 10px 0 0; }
+.official-links li { min-width: 0; max-width: 100%; }
+.items { margin: 12px 0 0; }
+.items li { padding: 10px 0; }
+.items li + li { border-top: 1px solid var(--border); }
+.items li:last-child { padding-bottom: 0; }
+.item-title { font-weight: 700; }
+.item-subtitle, .item-period { margin-top: 2px; }
+.new-badge { margin-right: .3em; white-space: nowrap; }
+footer { margin-top: 16px; }
+@media (max-width: 480px) {
+  body { padding: 20px 12px; }
+  .platform { padding: 14px; }
+}
 </style>
 </head>
 <body>"""
@@ -662,30 +712,29 @@ def render_summary(payload: dict[str, Any]) -> str:
         f"<p class=\"summary\">今天是否有新增活動：<strong>{'是' if has_new else '否'}</strong>"
         f"{platform_suffix}</p>"
         "<p class=\"notice\">※ 本頁僅彙整活動標題與官方入口；不保證資訊完整性、即時性或實際優惠內容，請以各平台官方說明為準。</p>"
-        "</header><hr>"
+        "</header>"
     )
 
 
 def render_status(platform: dict[str, Any]) -> str:
     status = platform["status"]
     if status == "entry_only":
-        return '<p class="status">入口模式：僅提供官方頁面連結。</p>'
+        return ""
     if status == "ok":
         return f'<p class="status">活動數量：{len(platform["items"])}</p>'
     if status == "empty":
         return '<p class="status">本次未找到可顯示的活動。</p>'
 
-    error = escape_text(platform.get("error") or "未知錯誤")
     http_status = platform.get("http_status")
-    http_text = f"（HTTP {http_status}）" if http_status is not None else ""
-    return f'<p class="status status-error">擷取失敗{http_text}：{error}</p>'
+    http_text = f"（HTTP {escape_text(http_status)}）" if http_status is not None else ""
+    return f'<p class="status status-error">活動暫時無法更新{http_text}</p>'
 
 
 def render_items(items: list[dict[str, Any]]) -> str:
     if not items:
         return ""
 
-    lines = ['<div class="item-block"><strong>活動清單</strong><ul class="items">']
+    lines = ['<ul class="items" aria-label="活動清單">']
     for item in items:
         badge = '<span class="new-badge" aria-label="新活動">🆕</span>' if item["is_new"] else ""
         title = escape_text(item["title"])
@@ -697,77 +746,85 @@ def render_items(items: list[dict[str, Any]]) -> str:
         else:
             title_html = title
 
-        details = [item.get("subtitle"), item.get("period_text")]
-        detail_html = "".join(
-            f'<div class="item-detail">{escape_text(value)}</div>'
-            for value in details
-            if value
-        )
-        lines.append(f"<li>{badge}{title_html}{detail_html}</li>")
-    lines.append("</ul></div>")
-    return "\n".join(lines)
-
-
-def render_extra_links(extra_links: list[dict[str, Any]]) -> str:
-    if not extra_links:
-        return ""
-
-    lines = ['<div class="extra-links"><strong>補充入口</strong><ul>']
-    for link in extra_links:
-        note = (
-            f'<div class="extra-note">{escape_text(link["note"])}</div>'
-            if link.get("note")
-            else ""
-        )
+        subtitle = item.get("subtitle")
+        period = item.get("period_text")
+        subtitle_html = f'<div class="item-subtitle">{escape_text(subtitle)}</div>' if subtitle else ""
+        period_html = f'<div class="item-period">{escape_text(period)}</div>' if period else ""
         lines.append(
-            f'<li><a href="{escape_text(link["url"])}" target="_blank" '
-            f'rel="noopener noreferrer">{escape_text(link["label"])}</a>{note}</li>'
+            f'<li><div class="item-title">{badge}{title_html}</div>{subtitle_html}{period_html}</li>'
         )
-    lines.append("</ul></div>")
+    lines.append("</ul>")
     return "\n".join(lines)
+
+
+_PLATFORM_ANCHORS = {
+    "Pubu": "pubu",
+    "BookWalker": "bookwalker",
+    "Kobo": "kobo",
+    "Readmoo": "readmoo",
+    "HyRead": "hyread",
+    "博客來": "books",
+}
+
+
+def render_platform_nav(platforms: list[dict[str, Any]]) -> str:
+    links = [
+        f'<a href="#{_PLATFORM_ANCHORS[value["platform"]]}">{escape_text(value["platform"])}</a>'
+        for value in platforms
+    ]
+    return "\n".join(['<nav class="platform-nav" aria-label="平台快速導覽">', *links, "</nav>"])
+
+
+def render_official_links(platform: dict[str, Any]) -> str:
+    source_label = "Kobo 優惠書展" if platform["platform"] == "Kobo" else "前往官方活動頁"
+    links = [(source_label, platform["url"])]
+    links.extend((link["label"], link["url"]) for link in platform["extra_links"])
+    return "\n".join(
+        [
+            '<ul class="official-links" aria-label="官方入口">',
+            *(
+                f'<li><a href="{escape_text(url)}" target="_blank" rel="noopener noreferrer">'
+                f'{escape_text(label)} <span aria-hidden="true">↗</span></a></li>'
+                for label, url in links
+            ),
+            "</ul>",
+        ]
+    )
 
 
 def render_platform_section(platform: dict[str, Any]) -> str:
-    mode_labels = {"full": "完整擷取", "partial": "部分擷取", "entry": "入口模式"}
-    page_title = (
-        f'<p class="meta">頁面標題：{escape_text(platform["page_title"])}</p>'
-        if platform.get("page_title")
-        else ""
-    )
-    source_label = (
-        "Kobo 優惠書展" if platform["platform"] == "Kobo" else "→ 前往官方活動頁"
-    )
-    source_link = (
-        f'<p><a href="{escape_text(platform["url"])}" target="_blank" '
-        f'rel="noopener noreferrer">{source_label}</a></p>'
-    )
+    anchor = _PLATFORM_ANCHORS[platform["platform"]]
     return "\n".join(
         [
-            '<section class="platform">',
-            f'<h2>{escape_text(platform["platform"])}</h2>',
-            f'<p class="meta">模式：{escape_text(mode_labels[platform["mode"]])}</p>',
-            f'<p class="meta">備註：{escape_text(platform["note"])}</p>',
-            page_title,
+            f'<section class="platform" id="{anchor}" aria-labelledby="{anchor}-title">',
+            f'<h2 id="{anchor}-title">{escape_text(platform["platform"])}</h2>',
             render_status(platform),
+            render_official_links(platform),
             render_items(platform["items"]),
-            source_link,
-            render_extra_links(platform["extra_links"]),
-            "</section><hr>",
+            "</section>",
         ]
     )
 
 
 def render_footer() -> str:
     return (
-        "<footer>v2 僅整理指定官方活動頁及入口；不計券後價、單書比價或推薦。"
-        "補充入口不列入活動數量及新增判定。</footer></body></html>"
+        "<footer>僅整理指定官方活動頁及入口；不計券後價、單書比價或推薦。</footer></body></html>"
     )
 
 
 def render_document(payload: dict[str, Any]) -> str:
-    sections = "\n".join(render_platform_section(value) for value in payload["platforms"])
+    platforms = payload["platforms"]
+    sections = "\n".join(render_platform_section(value) for value in platforms)
     return "\n".join(
-        [render_header(), render_summary(payload), "<main>", sections, "</main>", render_footer()]
+        [
+            render_header(),
+            render_summary(payload),
+            render_platform_nav(platforms),
+            "<main>",
+            sections,
+            "</main>",
+            render_footer(),
+        ]
     )
 
 
