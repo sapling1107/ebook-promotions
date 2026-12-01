@@ -1,11 +1,10 @@
 {
   "schema_version": 2,
-  "parser_version": 3,
-  "updated_at": "2026-12-01T14:42+08:00",
+  "parser_version": 4,
+  "updated_at": "2026-12-01T18:38+08:00",
   "has_new_items": true,
   "new_platforms": [
-    "Pubu",
-    "BookWalker"
+    "Pubu"
   ],
   "platforms": [
     {
@@ -33,46 +32,53 @@
           "is_new": false
         },
         {
+          "title": "禾馬 12 月全書系 7 折起書展",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-01 ~ 2026-12-31",
+          "url": "https://www.pubu.com.tw/campaign/event/homer1201",
+          "is_new": true
+        },
+        {
           "title": "《山國峽恩仇記：劉慕沙譯作集5》",
           "subtitle": null,
           "period_text": "有效期限2026-12-01 ~ 2026-12-27",
           "url": "https://www.pubu.com.tw/ebook/712240",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "202612飽讀新書",
           "subtitle": null,
           "period_text": "有效期限2026-12-01 ~ 2026-12-31",
           "url": "https://www.pubu.com.tw/campaign/event/content/145022",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "博識出版電子書展9折起",
           "subtitle": null,
           "period_text": "有效期限2026-12-01 ~ 2027-01-11",
           "url": "https://www.pubu.com.tw/campaign/event/boshiFair1201",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "尖端45th 每月漫畫名家推薦 12月 酒井真由",
           "subtitle": null,
           "period_text": "有效期限2026-12-01 ~ 2026-12-31",
           "url": "https://www.pubu.com.tw/campaign/event/sppArtist1201",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "皇冠12月第一波新書88折－《巧克力碎片》",
           "subtitle": null,
           "period_text": "有效期限2026-11-30 ~ 2026-12-31",
           "url": "https://www.pubu.com.tw/campaign/event/crownNew1130",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "早安健康2026.12月號",
           "subtitle": null,
           "period_text": "有效期限2026-11-30 ~ 2026-12-31",
           "url": "https://www.pubu.com.tw/bookbuffet/magazine/711906",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "漫畫小劇場 Vol. 001",
@@ -86,21 +92,21 @@
           "subtitle": null,
           "period_text": "有效期限2026-11-27 ~ 2026-12-17",
           "url": "https://www.pubu.com.tw/campaign/bookfair/apocalypse-yuri-romance",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "橡樹之下3｜小說漫畫套書77折、單書88折",
           "subtitle": null,
           "period_text": "有效期限2026-11-27 ~ 2026-12-17",
           "url": "https://www.pubu.com.tw/campaign/bookfair/under-the-oak-tree",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "鈴木光司《邊緣》｜上下集單書 88 折",
           "subtitle": null,
           "period_text": "有效期限2026-11-27 ~ 2026-12-17",
           "url": "https://www.pubu.com.tw/campaign/bookfair/edge1127",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Pubook Mobile 限時優惠",
@@ -248,13 +254,6 @@
           "period_text": "有效期限2026-11-01 ~ 2026-12-31",
           "url": "https://www.pubu.com.tw/ebook/594118",
           "is_new": false
-        },
-        {
-          "title": "大塊文化30周年慶│全書系85折",
-          "subtitle": null,
-          "period_text": "有效期限2026-11-01 ~ 2026-12-31",
-          "url": "https://www.pubu.com.tw/campaign/bookfair/locus1101",
-          "is_new": true
         }
       ],
       "extra_links": [
@@ -280,63 +279,63 @@
           "subtitle": "瀬戸環奈、石川澪等➤立即收藏",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/search?v=884&order=sell_desc",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "小学館日文寫真新刊登場！",
           "subtitle": "快來探索日系寫真的魅力 ❤",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/search?v=1007&order=sell_desc",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "尖端45週年特別我推：酒井真由",
           "subtitle": "限時75折起，買套書再送精美贈品",
           "period_text": null,
           "url": "https://cp.bookwalker.com.tw/event/2026/20261201_spp_mayusakai",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "12.1-12.31 聯合文學雜誌年末季",
           "subtitle": "特價119元起！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/unitas_2026",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "12.1-12.31 商周全書系展75折起",
           "subtitle": "切換玩家心態，破解人生卡關",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/bwptw_202612",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "三日月：GL漫畫輕小說展",
           "subtitle": "單本88折、二本85折，漫畫95折",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/mikazuki3_261201",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "11.26-12.11 潘國靈紀年書展",
           "subtitle": "限時單書85折、雙書82折！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/Kwokling261126/10037?detail=1",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "「有始有終」完結作強化月間！",
           "subtitle": "指定完結連載作品 點數25倍送",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/kadokawaserial_20261201/9878?series_display=1",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "12.1-12.31 逗點16周年慶🎉",
           "subtitle": "全書系單書88折！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/comma261201",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "《設計師一定要懂的基礎印刷學》",
@@ -427,7 +426,7 @@
           "subtitle": "聖誕限定｜單書82折、三書75折",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/IRODORI20261201",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "城邦1月版權到期書展",
@@ -703,13 +702,6 @@
           "is_new": false
         },
         {
-          "title": "漫讀內容情報局",
-          "subtitle": "獨家專訪只有這裡看得到",
-          "period_text": null,
-          "url": "https://blog.bookwalker.com.tw/",
-          "is_new": false
-        },
-        {
           "title": "布克全書系66折",
           "subtitle": "1/1至12/31",
           "period_text": null,
@@ -721,15 +713,26 @@
     },
     {
       "platform": "Kobo",
-      "url": "https://www.kobo.com/tw/zh/p/tw-publicationpicks-wkdsale",
-      "mode": "partial",
-      "note": "指定活動頁摘要，只擷取明確的活動標題連結",
+      "url": "https://www.kobo.com/zh/blog/booklist_promotion-featured-books",
+      "mode": "entry",
+      "note": "入口模式，提供官方優惠書展與補充入口",
       "page_title": null,
-      "status": "http_error",
-      "http_status": 403,
-      "error": "requests: 403 Client Error: Forbidden for url: https://www.kobo.com/tw/zh/p/tw-publicationpicks-wkdsale; Playwright fallback: Kobo Playwright timeout after 30000ms",
+      "status": "entry_only",
+      "http_status": null,
+      "error": null,
       "items": [],
-      "extra_links": []
+      "extra_links": [
+        {
+          "label": "Kobo 九九書單",
+          "url": "https://www.kobo.com/zh/blog/tag/%E4%B9%9D%E4%B9%9D%E6%9B%B8%E5%96%AE",
+          "note": "補充入口，不納入活動清單、新活動判定或活動數量"
+        },
+        {
+          "label": "Kobo 獨家優惠",
+          "url": "https://www.kobo.com/zh/blog/booklist_exclusive-bookpromotion",
+          "note": "補充入口，不納入活動清單、新活動判定或活動數量"
+        }
+      ]
     },
     {
       "platform": "Readmoo",
@@ -759,7 +762,13 @@
       "http_status": null,
       "error": null,
       "items": [],
-      "extra_links": []
+      "extra_links": [
+        {
+          "label": "HyRead 週末快閃99",
+          "url": "https://ebook.hyread.com.tw/Template/store/eventPage.jsp?id=1200",
+          "note": "補充入口，不納入活動清單、新活動判定或活動數量"
+        }
+      ]
     },
     {
       "platform": "博客來",
@@ -771,7 +780,13 @@
       "http_status": null,
       "error": null,
       "items": [],
-      "extra_links": []
+      "extra_links": [
+        {
+          "label": "博客來電子書館",
+          "url": "https://www.books.com.tw/web/ebook",
+          "note": "補充入口，不納入活動清單、新活動判定或活動數量"
+        }
+      ]
     }
   ]
 }
