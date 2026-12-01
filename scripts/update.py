@@ -623,7 +623,7 @@ def render_header() -> str:
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>電子書平台活動快照</title>
 <style>
 :root {
@@ -639,9 +639,7 @@ def render_header() -> str:
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", Helvetica, Arial, sans-serif;
   line-height: 1.65;
-  padding: 32px 20px;
-  max-width: 1020px;
-  margin: 0 auto;
+  margin: 0;
   background: var(--page);
   color: var(--text);
   overflow-wrap: anywhere;
@@ -655,8 +653,7 @@ a:focus { outline: 2px solid var(--accent); outline-offset: 3px; }
 a:focus-visible { outline-width: 3px; }
 .notice, .status, .item-subtitle, .item-period, footer { color: var(--muted); font-size: .875rem; }
 .notice { margin-top: 8px; }
-.platform-nav, .official-links { display: flex; flex-wrap: wrap; gap: 8px; }
-.platform-nav { margin: 16px 0 20px; }
+.official-links { display: flex; flex-wrap: wrap; gap: 8px; }
 .platform-nav a, .official-links a {
   display: inline-block;
   min-height: 44px;
@@ -668,6 +665,18 @@ a:focus-visible { outline-width: 3px; }
 }
 .platform-nav a:hover, .official-links a:hover { background: var(--page); border-color: var(--accent); }
 main { display: grid; gap: 16px; }
+.page { margin-inline: auto; }
+#top { scroll-margin-top: max(64px, env(safe-area-inset-top, 0px)); }
+.platform-nav a { text-align: center; }
+.platform-nav .back-to-top {
+  display: grid;
+  place-items: center;
+  inline-size: var(--nav-control);
+  block-size: var(--nav-control);
+  padding: 0;
+  font-size: 1.25rem;
+  text-decoration: none;
+}
 .platform {
   min-width: 0;
   padding: 20px;
@@ -688,8 +697,86 @@ main { display: grid; gap: 16px; }
 .item-subtitle, .item-period { margin-top: 2px; }
 .new-badge { margin-right: .3em; white-space: nowrap; }
 footer { margin-top: 16px; }
+:root { --nav-control: max(44px, 2.75rem); }
+@media (min-width: 1280px) {
+  .page { max-width: 1272px; padding: 32px 64px; }
+  .page-layout {
+    display: grid;
+    grid-template-columns: 144px minmax(0, 980px);
+    align-items: start;
+    gap: 20px;
+    margin-top: 20px;
+  }
+  .platform-nav {
+    position: sticky;
+    top: 16px;
+    display: grid;
+    gap: 8px;
+    max-height: calc(100vh - 32px);
+    max-height: calc(100dvh - 32px);
+    overflow-y: auto;
+    padding: 6px;
+    scroll-padding-block: 6px;
+  }
+  .platform-nav .back-to-top {
+    position: fixed;
+    right: 8px;
+    bottom: 16px;
+  }
+}
+@media (width < 1280px) {
+  :root {
+    --dock-gap: 8px;
+    --dock-padding: 8px;
+    --dock-safe-bottom: env(safe-area-inset-bottom, 0px);
+    --dock-height: calc(3 * var(--nav-control) + 2 * var(--dock-gap) + 2 * var(--dock-padding) + 1px + var(--dock-safe-bottom));
+  }
+  /* Give the page its own scrollport so the fixed controls never cover it. */
+  .page-scroll {
+    position: fixed;
+    inset: 0 0 var(--dock-height);
+    overflow-y: auto;
+    scroll-padding-block: 8px;
+  }
+  .page {
+    max-width: 1020px;
+    padding: max(32px, env(safe-area-inset-top, 0px))
+      max(20px, env(safe-area-inset-right, 0px))
+      32px max(20px, env(safe-area-inset-left, 0px));
+  }
+  .page-layout { margin-top: 20px; }
+  .platform-nav {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(3, var(--nav-control));
+    gap: var(--dock-gap);
+    padding: var(--dock-padding) max(12px, env(safe-area-inset-right, 0px))
+      calc(var(--dock-padding) + var(--dock-safe-bottom))
+      max(12px, env(safe-area-inset-left, 0px));
+    background: var(--page);
+    border-top: 1px solid var(--border);
+  }
+  .platform-nav a {
+    display: grid;
+    place-items: center;
+    min-width: 0;
+    padding: 0 4px;
+    line-height: 1.1;
+  }
+  .platform-nav a:nth-child(-n+3) { grid-row: 2; }
+  .platform-nav a:nth-child(n+4):nth-child(-n+6) { grid-row: 3; }
+  .platform-nav .back-to-top { grid-area: 1 / 3; justify-self: end; }
+  .platform-nav .back-to-top-text { display: none; }
+}
 @media (max-width: 480px) {
-  body { padding: 20px 12px; }
+  .page {
+    padding: max(20px, env(safe-area-inset-top, 0px))
+      max(12px, env(safe-area-inset-right, 0px))
+      20px max(12px, env(safe-area-inset-left, 0px));
+  }
   .platform { padding: 14px; }
 }
 </style>
@@ -706,7 +793,7 @@ def render_summary(payload: dict[str, Any]) -> str:
     platform_text = "、".join(escape_text(value) for value in new_platforms)
     platform_suffix = f"（新增活動平台：{platform_text}）" if platform_text else ""
     return (
-        "<header>"
+        '<header id="top">'
         "<h1>📚 電子書平台活動快照</h1>"
         f"<p>更新時間（台灣）：<strong>{escape_text(updated_at_text)}</strong></p>"
         f"<p class=\"summary\">今天是否有新增活動：<strong>{'是' if has_new else '否'}</strong>"
@@ -772,7 +859,16 @@ def render_platform_nav(platforms: list[dict[str, Any]]) -> str:
         f'<a href="#{_PLATFORM_ANCHORS[value["platform"]]}">{escape_text(value["platform"])}</a>'
         for value in platforms
     ]
-    return "\n".join(['<nav class="platform-nav" aria-label="平台快速導覽">', *links, "</nav>"])
+    return "\n".join(
+        [
+            '<nav class="platform-nav" aria-label="平台快速導覽">',
+            *links,
+            '<a class="back-to-top-text" href="#top">返回頂端</a>',
+            '<a class="back-to-top" href="#top" aria-label="返回頂端">'
+            '<span aria-hidden="true">↑</span></a>',
+            "</nav>",
+        ]
+    )
 
 
 def render_official_links(platform: dict[str, Any]) -> str:
@@ -808,7 +904,7 @@ def render_platform_section(platform: dict[str, Any]) -> str:
 
 def render_footer() -> str:
     return (
-        "<footer>僅整理指定官方活動頁及入口；不計券後價、單書比價或推薦。</footer></body></html>"
+        "<footer>僅整理指定官方活動頁及入口；不計券後價、單書比價或推薦。</footer>"
     )
 
 
@@ -818,12 +914,16 @@ def render_document(payload: dict[str, Any]) -> str:
     return "\n".join(
         [
             render_header(),
+            '<div class="page-scroll"><div class="page">',
             render_summary(payload),
+            '<div class="page-layout">',
             render_platform_nav(platforms),
             "<main>",
             sections,
             "</main>",
+            "</div>",
             render_footer(),
+            "</div></div></body></html>",
         ]
     )
 
