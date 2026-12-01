@@ -5,195 +5,236 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>電子書平台活動快照</title>
 <style>
-:root { color-scheme: light; }
-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", Helvetica, Arial, sans-serif; line-height: 1.65; padding: 16px; max-width: 980px; margin: 0 auto; color: #111; }
-h1 { margin: 0 0 8px; }
-h2 { margin: 6px 0; }
+:root {
+  color-scheme: light;
+  --page: #F8F5EF;
+  --card: #FFFFFF;
+  --text: #514238;
+  --accent: #87694B;
+  --muted: #746358;
+  --border: #E6DCD0;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+  padding: 32px 20px;
+  max-width: 1020px;
+  margin: 0 auto;
+  background: var(--page);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+h1 { margin: 0 0 8px; font-size: clamp(1.5rem, 4vw, 2rem); }
+h2 { margin: 0; font-size: 1.25rem; }
 p { margin: 4px 0; }
-.summary { margin-bottom: 16px; }
-.notice { font-size: .85rem; color: #666; margin: 8px 0 10px; }
-.platform { padding: 12px 0; }
-.meta, .status, .item-detail, .extra-note { color: #666; }
-.status-error { color: #b00020; }
-.items { margin: 8px 0 10px 20px; padding: 0; }
-.items li { margin: 7px 0; }
-.new-badge { margin-right: .3em; }
-.extra-links { margin: 8px 0; padding: 10px 14px; background: #f6f7f8; border-radius: 8px; }
-hr { border: 0; border-top: 1px solid #ddd; }
-footer { font-size: .8rem; color: #666; margin-top: 14px; }
+a { color: var(--accent); text-underline-offset: .18em; }
+a:hover { color: var(--text); }
+a:focus { outline: 2px solid var(--accent); outline-offset: 3px; }
+a:focus-visible { outline-width: 3px; }
+.notice, .status, .item-subtitle, .item-period, footer { color: var(--muted); font-size: .875rem; }
+.notice { margin-top: 8px; }
+.platform-nav, .official-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.platform-nav { margin: 16px 0 20px; }
+.platform-nav a, .official-links a {
+  display: inline-block;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 8px 12px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.platform-nav a:hover, .official-links a:hover { background: var(--page); border-color: var(--accent); }
+main { display: grid; gap: 16px; }
+.platform {
+  min-width: 0;
+  padding: 20px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  scroll-margin-top: 12px;
+}
+.status-error { color: #8D3D30; }
+.official-links, .items { list-style: none; padding: 0; }
+.official-links { margin: 10px 0 0; }
+.official-links li { min-width: 0; max-width: 100%; }
+.items { margin: 12px 0 0; }
+.items li { padding: 10px 0; }
+.items li + li { border-top: 1px solid var(--border); }
+.items li:last-child { padding-bottom: 0; }
+.item-title { font-weight: 700; }
+.item-subtitle, .item-period { margin-top: 2px; }
+.new-badge { margin-right: .3em; white-space: nowrap; }
+footer { margin-top: 16px; }
+@media (max-width: 480px) {
+  body { padding: 20px 12px; }
+  .platform { padding: 14px; }
+}
 </style>
 </head>
 <body>
-<header><h1>📚 電子書平台活動快照</h1><p>更新時間（台灣）：<strong>2026/12/01 18:38</strong></p><p class="summary">今天是否有新增活動：<strong>是</strong>（新增活動平台：Pubu）</p><p class="notice">※ 本頁僅彙整活動標題與官方入口；不保證資訊完整性、即時性或實際優惠內容，請以各平台官方說明為準。</p></header><hr>
+<header><h1>📚 電子書平台活動快照</h1><p>更新時間（台灣）：<strong>2026/12/01 19:10</strong></p><p class="summary">今天是否有新增活動：<strong>是</strong>（新增活動平台：Pubu）</p><p class="notice">※ 本頁僅彙整活動標題與官方入口；不保證資訊完整性、即時性或實際優惠內容，請以各平台官方說明為準。</p></header>
+<nav class="platform-nav" aria-label="平台快速導覽">
+<a href="#pubu">Pubu</a>
+<a href="#bookwalker">BookWalker</a>
+<a href="#kobo">Kobo</a>
+<a href="#readmoo">Readmoo</a>
+<a href="#hyread">HyRead</a>
+<a href="#books">博客來</a>
+</nav>
 <main>
-<section class="platform">
-<h2>Pubu</h2>
-<p class="meta">模式：完整擷取</p>
-<p class="meta">備註：完整擷取本次活動頁回應中的全部卡片（不含每日 99 元專區）</p>
-<p class="meta">頁面標題：全站活動 | Pubu - 電子書自由閱讀、自由出版</p>
+<section class="platform" id="pubu" aria-labelledby="pubu-title">
+<h2 id="pubu-title">Pubu</h2>
 <p class="status">活動數量：34</p>
-<div class="item-block"><strong>活動清單</strong><ul class="items">
-<li><a href="https://pubu99select.my.canva.site/pubu2026xmas" target="_blank" rel="noopener noreferrer">Pubu 聖誕跨年倒數禮物日曆 每日限時$99</a><div class="item-detail">有效期限2026-12-01 ~ 2026-12-31</div></li>
-<li><a href="https://www.pubu.com.tw/" target="_blank" rel="noopener noreferrer">天天都是會員日 4本79折起</a><div class="item-detail">有效期限2026-12-01 ~ 2026-12-31</div></li>
-<li><span class="new-badge" aria-label="新活動">🆕</span><a href="https://www.pubu.com.tw/campaign/event/homer1201" target="_blank" rel="noopener noreferrer">禾馬 12 月全書系 7 折起書展</a><div class="item-detail">有效期限2026-12-01 ~ 2026-12-31</div></li>
-<li><a href="https://www.pubu.com.tw/ebook/712240" target="_blank" rel="noopener noreferrer">《山國峽恩仇記：劉慕沙譯作集5》</a><div class="item-detail">有效期限2026-12-01 ~ 2026-12-27</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/event/content/145022" target="_blank" rel="noopener noreferrer">202612飽讀新書</a><div class="item-detail">有效期限2026-12-01 ~ 2026-12-31</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/event/boshiFair1201" target="_blank" rel="noopener noreferrer">博識出版電子書展9折起</a><div class="item-detail">有效期限2026-12-01 ~ 2027-01-11</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/event/sppArtist1201" target="_blank" rel="noopener noreferrer">尖端45th 每月漫畫名家推薦 12月 酒井真由</a><div class="item-detail">有效期限2026-12-01 ~ 2026-12-31</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/event/crownNew1130" target="_blank" rel="noopener noreferrer">皇冠12月第一波新書88折－《巧克力碎片》</a><div class="item-detail">有效期限2026-11-30 ~ 2026-12-31</div></li>
-<li><a href="https://www.pubu.com.tw/bookbuffet/magazine/711906" target="_blank" rel="noopener noreferrer">早安健康2026.12月號</a><div class="item-detail">有效期限2026-11-30 ~ 2026-12-31</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/manga-bu-wan-vol-001" target="_blank" rel="noopener noreferrer">漫畫小劇場 Vol. 001</a><div class="item-detail">有效期限2026-11-29 ~ 2026-12-26</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/apocalypse-yuri-romance" target="_blank" rel="noopener noreferrer">尚未奏響的世界末日序曲│九夏百合作85折</a><div class="item-detail">有效期限2026-11-27 ~ 2026-12-17</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/under-the-oak-tree" target="_blank" rel="noopener noreferrer">橡樹之下3｜小說漫畫套書77折、單書88折</a><div class="item-detail">有效期限2026-11-27 ~ 2026-12-17</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/edge1127" target="_blank" rel="noopener noreferrer">鈴木光司《邊緣》｜上下集單書 88 折</a><div class="item-detail">有效期限2026-11-27 ~ 2026-12-17</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/event/content/629194" target="_blank" rel="noopener noreferrer">Pubook Mobile 限時優惠</a><div class="item-detail">有效期限2026-11-26 ~ 2026-12-31</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/azothbooks1125" target="_blank" rel="noopener noreferrer">文科生1–6集｜系列單書82折・套書上市首三日999元</a><div class="item-detail">有效期限2026-11-25 ~ 2026-12-31</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/event/content/657366" target="_blank" rel="noopener noreferrer">Pubook Mobile x 《飢餓遊戲》$8390</a><div class="item-detail">有效期限2026-11-18 ~ 2026-12-15</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/ryoritaiwan1123" target="_blank" rel="noopener noreferrer">首屆食冊獎｜主廚推薦飲食書籍指南</a><div class="item-detail">有效期限2026-11-23 ~ 2026-12-31</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/kadokawa1120" target="_blank" rel="noopener noreferrer">11月次元交會⚔️：熱門動畫原作展85折</a><div class="item-detail">有效期限2026-11-20 ~ 2026-12-10</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/maplebook1120" target="_blank" rel="noopener noreferrer">閱讀打造更好的自己│自我成長展88折</a><div class="item-detail">有效期限2026-11-20 ~ 2026-12-20</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/spp1120-2" target="_blank" rel="noopener noreferrer">愚者之夜｜動畫上映歡慶77折</a><div class="item-detail">有效期限2026-11-20 ~ 2026-12-11</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/spp1120-1" target="_blank" rel="noopener noreferrer">事業、感情、黃賭毒│尖端成人話題展79折</a><div class="item-detail">有效期限2026-11-20 ~ 2026-12-09</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/gobooks1119" target="_blank" rel="noopener noreferrer">無所畏懼│高寶勵志書展單本85折起</a><div class="item-detail">有效期限2026-11-19 ~ 2026-12-31</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/commonmasterpress1118" target="_blank" rel="noopener noreferrer">《沙丘》電影書衣珍藏版│套書75折起</a><div class="item-detail">有效期限2026-11-18 ~ 2027-01-03</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/gaeabooks1118" target="_blank" rel="noopener noreferrer">圖書館員｜雪麗．湯瑪斯推理書展85折</a><div class="item-detail">有效期限2026-11-18 ~ 2026-12-18</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/kadokawa1117" target="_blank" rel="noopener noreferrer">水泉《第N次狙擊3》│完結書展75折起</a><div class="item-detail">有效期限2026-11-17 ~ 2026-12-07</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/event/lineanovel1115" target="_blank" rel="noopener noreferrer">娜歐米個展-華麗與腐朽│套書7折起</a><div class="item-detail">有效期限2026-11-15 ~ 2026-12-15</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/kadokawa-award1113" target="_blank" rel="noopener noreferrer">被選中的故事，等你召喚│得獎輕小說85折</a><div class="item-detail">有效期限2026-11-13 ~ 2026-12-03</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/maplebook1113a-2" target="_blank" rel="noopener noreferrer">探索生活的各種未知│生活靈感展88折</a><div class="item-detail">有效期限2026-11-13 ~ 2026-12-13</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/maplebook1113b" target="_blank" rel="noopener noreferrer">放飛煩惱，放鬆自己│療癒放鬆展88折</a><div class="item-detail">有效期限2026-11-13 ~ 2026-12-13</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/kadokawa1113" target="_blank" rel="noopener noreferrer">韓漫《代號：安娜塔西亞》1│購買即贈書卡</a><div class="item-detail">有效期限2026-11-13 ~ 2026-12-13</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/lessonoftheevil" target="_blank" rel="noopener noreferrer">貴志祐介《惡之教典》│30週年版85折起</a><div class="item-detail">有效期限2026-11-11 ~ 2026-12-11</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/event/Openbook2026" target="_blank" rel="noopener noreferrer">2026 Openbook 好書獎入圍書展</a><div class="item-detail">有效期限2026-11-06 ~ 2027-02-28</div></li>
-<li><a href="https://www.pubu.com.tw/campaign/bookfair/azothbooks1102" target="_blank" rel="noopener noreferrer">《我的完美葬禮》│漫遊者韓、日小說85折</a><div class="item-detail">有效期限2026-11-02 ~ 2026-12-01</div></li>
-<li><a href="https://www.pubu.com.tw/ebook/594118" target="_blank" rel="noopener noreferrer">Pubook Pro 即將完售</a><div class="item-detail">有效期限2026-11-01 ~ 2026-12-31</div></li>
-</ul></div>
-<p><a href="https://www.pubu.com.tw/activity/ongoing" target="_blank" rel="noopener noreferrer">→ 前往官方活動頁</a></p>
-<div class="extra-links"><strong>補充入口</strong><ul>
-<li><a href="https://www.pubu.com.tw/campaign/event/pubu99select" target="_blank" rel="noopener noreferrer">Pubu 每日 99 元專區</a><div class="extra-note">補充入口，不納入活動清單、新活動判定或活動數量</div></li>
-</ul></div>
-</section><hr>
-<section class="platform">
-<h2>BookWalker</h2>
-<p class="meta">模式：部分擷取</p>
-<p class="meta">備註：部分擷取活動卡片；同一 href 合併為同一筆活動</p>
-<p class="meta">頁面標題：推薦主題&amp;活動 BOOK☆WALKER 台灣漫讀 / 電子書平台</p>
+<ul class="official-links" aria-label="官方入口">
+<li><a href="https://www.pubu.com.tw/activity/ongoing" target="_blank" rel="noopener noreferrer">前往官方活動頁 <span aria-hidden="true">↗</span></a></li>
+<li><a href="https://www.pubu.com.tw/campaign/event/pubu99select" target="_blank" rel="noopener noreferrer">Pubu 每日 99 元專區 <span aria-hidden="true">↗</span></a></li>
+</ul>
+<ul class="items" aria-label="活動清單">
+<li><div class="item-title"><a href="https://pubu99select.my.canva.site/pubu2026xmas" target="_blank" rel="noopener noreferrer">Pubu 聖誕跨年倒數禮物日曆 每日限時$99</a></div><div class="item-period">有效期限2026-12-01 ~ 2026-12-31</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/" target="_blank" rel="noopener noreferrer">天天都是會員日 4本79折起</a></div><div class="item-period">有效期限2026-12-01 ~ 2026-12-31</div></li>
+<li><div class="item-title"><span class="new-badge" aria-label="新活動">🆕</span><a href="https://www.pubu.com.tw/store/11" target="_blank" rel="noopener noreferrer">禾馬 12 月全書系 7 折起書展</a></div><div class="item-period">有效期限2026-12-01 ~ 2026-12-31</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/ebook/712240" target="_blank" rel="noopener noreferrer">《山國峽恩仇記：劉慕沙譯作集5》</a></div><div class="item-period">有效期限2026-12-01 ~ 2026-12-27</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/event/content/145022" target="_blank" rel="noopener noreferrer">202612飽讀新書</a></div><div class="item-period">有效期限2026-12-01 ~ 2026-12-31</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/event/boshiFair1201" target="_blank" rel="noopener noreferrer">博識出版電子書展9折起</a></div><div class="item-period">有效期限2026-12-01 ~ 2027-01-11</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/event/sppArtist1201" target="_blank" rel="noopener noreferrer">尖端45th 每月漫畫名家推薦 12月 酒井真由</a></div><div class="item-period">有效期限2026-12-01 ~ 2026-12-31</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/event/crownNew1130" target="_blank" rel="noopener noreferrer">皇冠12月第一波新書88折－《巧克力碎片》</a></div><div class="item-period">有效期限2026-11-30 ~ 2026-12-31</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/bookbuffet/magazine/711906" target="_blank" rel="noopener noreferrer">早安健康2026.12月號</a></div><div class="item-period">有效期限2026-11-30 ~ 2026-12-31</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/manga-bu-wan-vol-001" target="_blank" rel="noopener noreferrer">漫畫小劇場 Vol. 001</a></div><div class="item-period">有效期限2026-11-29 ~ 2026-12-26</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/apocalypse-yuri-romance" target="_blank" rel="noopener noreferrer">尚未奏響的世界末日序曲│九夏百合作85折</a></div><div class="item-period">有效期限2026-11-27 ~ 2026-12-17</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/under-the-oak-tree" target="_blank" rel="noopener noreferrer">橡樹之下3｜小說漫畫套書77折、單書88折</a></div><div class="item-period">有效期限2026-11-27 ~ 2026-12-17</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/edge1127" target="_blank" rel="noopener noreferrer">鈴木光司《邊緣》｜上下集單書 88 折</a></div><div class="item-period">有效期限2026-11-27 ~ 2026-12-17</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/event/content/629194" target="_blank" rel="noopener noreferrer">Pubook Mobile 限時優惠</a></div><div class="item-period">有效期限2026-11-26 ~ 2026-12-31</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/azothbooks1125" target="_blank" rel="noopener noreferrer">文科生1–6集｜系列單書82折・套書上市首三日999元</a></div><div class="item-period">有效期限2026-11-25 ~ 2026-12-31</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/event/content/657366" target="_blank" rel="noopener noreferrer">Pubook Mobile x 《飢餓遊戲》$8390</a></div><div class="item-period">有效期限2026-11-18 ~ 2026-12-15</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/ryoritaiwan1123" target="_blank" rel="noopener noreferrer">首屆食冊獎｜主廚推薦飲食書籍指南</a></div><div class="item-period">有效期限2026-11-23 ~ 2026-12-31</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/kadokawa1120" target="_blank" rel="noopener noreferrer">11月次元交會⚔️：熱門動畫原作展85折</a></div><div class="item-period">有效期限2026-11-20 ~ 2026-12-10</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/maplebook1120" target="_blank" rel="noopener noreferrer">閱讀打造更好的自己│自我成長展88折</a></div><div class="item-period">有效期限2026-11-20 ~ 2026-12-20</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/spp1120-2" target="_blank" rel="noopener noreferrer">愚者之夜｜動畫上映歡慶77折</a></div><div class="item-period">有效期限2026-11-20 ~ 2026-12-11</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/spp1120-1" target="_blank" rel="noopener noreferrer">事業、感情、黃賭毒│尖端成人話題展79折</a></div><div class="item-period">有效期限2026-11-20 ~ 2026-12-09</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/gobooks1119" target="_blank" rel="noopener noreferrer">無所畏懼│高寶勵志書展單本85折起</a></div><div class="item-period">有效期限2026-11-19 ~ 2026-12-31</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/commonmasterpress1118" target="_blank" rel="noopener noreferrer">《沙丘》電影書衣珍藏版│套書75折起</a></div><div class="item-period">有效期限2026-11-18 ~ 2027-01-03</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/gaeabooks1118" target="_blank" rel="noopener noreferrer">圖書館員｜雪麗．湯瑪斯推理書展85折</a></div><div class="item-period">有效期限2026-11-18 ~ 2026-12-18</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/kadokawa1117" target="_blank" rel="noopener noreferrer">水泉《第N次狙擊3》│完結書展75折起</a></div><div class="item-period">有效期限2026-11-17 ~ 2026-12-07</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/event/lineanovel1115" target="_blank" rel="noopener noreferrer">娜歐米個展-華麗與腐朽│套書7折起</a></div><div class="item-period">有效期限2026-11-15 ~ 2026-12-15</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/kadokawa-award1113" target="_blank" rel="noopener noreferrer">被選中的故事，等你召喚│得獎輕小說85折</a></div><div class="item-period">有效期限2026-11-13 ~ 2026-12-03</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/maplebook1113a-2" target="_blank" rel="noopener noreferrer">探索生活的各種未知│生活靈感展88折</a></div><div class="item-period">有效期限2026-11-13 ~ 2026-12-13</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/maplebook1113b" target="_blank" rel="noopener noreferrer">放飛煩惱，放鬆自己│療癒放鬆展88折</a></div><div class="item-period">有效期限2026-11-13 ~ 2026-12-13</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/kadokawa1113" target="_blank" rel="noopener noreferrer">韓漫《代號：安娜塔西亞》1│購買即贈書卡</a></div><div class="item-period">有效期限2026-11-13 ~ 2026-12-13</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/lessonoftheevil" target="_blank" rel="noopener noreferrer">貴志祐介《惡之教典》│30週年版85折起</a></div><div class="item-period">有效期限2026-11-11 ~ 2026-12-11</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/event/Openbook2026" target="_blank" rel="noopener noreferrer">2026 Openbook 好書獎入圍書展</a></div><div class="item-period">有效期限2026-11-06 ~ 2027-02-28</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/campaign/bookfair/azothbooks1102" target="_blank" rel="noopener noreferrer">《我的完美葬禮》│漫遊者韓、日小說85折</a></div><div class="item-period">有效期限2026-11-02 ~ 2026-12-01</div></li>
+<li><div class="item-title"><a href="https://www.pubu.com.tw/ebook/594118" target="_blank" rel="noopener noreferrer">Pubook Pro 即將完售</a></div><div class="item-period">有效期限2026-11-01 ~ 2026-12-31</div></li>
+</ul>
+</section>
+<section class="platform" id="bookwalker" aria-labelledby="bookwalker-title">
+<h2 id="bookwalker-title">BookWalker</h2>
 <p class="status">活動數量：62</p>
-<div class="item-block"><strong>活動清單</strong><ul class="items">
-<li><a href="https://www.bookwalker.com.tw/search?v=884&amp;order=sell_desc" target="_blank" rel="noopener noreferrer">双葉社人氣女優寫真新刊上架！</a><div class="item-detail">瀬戸環奈、石川澪等➤立即收藏</div></li>
-<li><a href="https://www.bookwalker.com.tw/search?v=1007&amp;order=sell_desc" target="_blank" rel="noopener noreferrer">小学館日文寫真新刊登場！</a><div class="item-detail">快來探索日系寫真的魅力 ❤</div></li>
-<li><a href="https://cp.bookwalker.com.tw/event/2026/20261201_spp_mayusakai" target="_blank" rel="noopener noreferrer">尖端45週年特別我推：酒井真由</a><div class="item-detail">限時75折起，買套書再送精美贈品</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/unitas_2026" target="_blank" rel="noopener noreferrer">12.1-12.31 聯合文學雜誌年末季</a><div class="item-detail">特價119元起！</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/bwptw_202612" target="_blank" rel="noopener noreferrer">12.1-12.31 商周全書系展75折起</a><div class="item-detail">切換玩家心態，破解人生卡關</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/mikazuki3_261201" target="_blank" rel="noopener noreferrer">三日月：GL漫畫輕小說展</a><div class="item-detail">單本88折、二本85折，漫畫95折</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/Kwokling261126/10037?detail=1" target="_blank" rel="noopener noreferrer">11.26-12.11 潘國靈紀年書展</a><div class="item-detail">限時單書85折、雙書82折！</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/kadokawaserial_20261201/9878?series_display=1" target="_blank" rel="noopener noreferrer">「有始有終」完結作強化月間！</a><div class="item-detail">指定完結連載作品 點數25倍送</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/comma261201" target="_blank" rel="noopener noreferrer">12.1-12.31 逗點16周年慶🎉</a><div class="item-detail">全書系單書88折！</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/cubepress_261128" target="_blank" rel="noopener noreferrer">《設計師一定要懂的基礎印刷學》</a><div class="item-detail">11.28-12.28 單書88折，雙書85折</div></li>
-<li><a href="https://www.bookwalker.com.tw/product/314707" target="_blank" rel="noopener noreferrer">《22趟自由式》新書上市85折</a><div class="item-detail">BookTok年度暢銷書獎</div></li>
-<li><a href="https://www.bookwalker.com.tw/product/314710" target="_blank" rel="noopener noreferrer">《害怕活下去的人》新書85折</a><div class="item-detail">什麼樣的人，才算真正活著？</div></li>
-<li><a href="https://www.bookwalker.com.tw/product/314708" target="_blank" rel="noopener noreferrer">《你真的有看見自己的價值嗎？》</a><div class="item-detail">你的價值，再也不打折！</div></li>
-<li><a href="https://cp.bookwalker.com.tw/event/2026/20261127_kadokawa" target="_blank" rel="noopener noreferrer">台灣角川．精選講談社作品</a><div class="item-detail">85折 再送電子書卡</div></li>
-<li><a href="https://www.bookwalker.com.tw/product/314517" target="_blank" rel="noopener noreferrer">《Toby King 托比王 2》新書上市</a><div class="item-detail">金漫獎年度漫畫獎續集上市！</div></li>
-<li><a href="https://www.bookwalker.com.tw/product/314383" target="_blank" rel="noopener noreferrer">《覺知你已死亡》新書上市88折</a><div class="item-detail">去活著，也死去──且不留遺憾</div></li>
-<li><a href="https://www.bookwalker.com.tw/product/314436" target="_blank" rel="noopener noreferrer">《錯置的靈魂》新書上市</a><div class="item-detail">不正常戀愛與非常規命案</div></li>
-<li><a href="https://www.bookwalker.com.tw/search?series=14289" target="_blank" rel="noopener noreferrer">《萬節不復》系列新書上市</a><div class="item-detail">別人過節，他們過劫！</div></li>
-<li><a href="https://www.bookwalker.com.tw/product/314437" target="_blank" rel="noopener noreferrer">《我在唐朝等嫁人》新書上市</a></li>
-<li><a href="https://www.bookwalker.com.tw/event/kodansha20261127/9949" target="_blank" rel="noopener noreferrer">11.27-12.10 講談社冬季寫真展 ➊</a><div class="item-detail">人氣日文寫真7折起！</div></li>
-<li><a href="https://www.bookwalker.com.tw/product/314390" target="_blank" rel="noopener noreferrer">《巴黎時間》新書上市85折</a><div class="item-detail">讓每天都有自己的從容與講究</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/IRODORI20261201" target="_blank" rel="noopener noreferrer">12.1-12.31_IRODORI comics</a><div class="item-detail">聖誕限定｜單書82折、三書75折</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/cite_202701" target="_blank" rel="noopener noreferrer">城邦1月版權到期書展</a><div class="item-detail">1/31前特價最低99元！</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/20261125_doujinsi" target="_blank" rel="noopener noreferrer">悅文社精選同人誌75折！</a><div class="item-detail">11.25-12.15 限時優惠中</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/MTEX261125/9890" target="_blank" rel="noopener noreferrer">11.25-12.23 MTEX AV寫真的寶庫</a><div class="item-detail">上架紀念寫真展69折起！</div></li>
-<li><a href="https://www.bookwalker.com.tw/product/314294" target="_blank" rel="noopener noreferrer">むじもり 老師BL新書上架！</a><div class="item-detail">天然呆後輩×傲嬌美男</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/maplebook1121" target="_blank" rel="noopener noreferrer">楓書坊【擺脫負擔，放鬆身心靈！】</a><div class="item-detail">11.21-12.21 單書85折、雙書8折</div></li>
-<li><a href="https://www.bookwalker.com.tw/search?v=1275&amp;order=sell_desc" target="_blank" rel="noopener noreferrer">白夜書房寫真新刊上架！</a><div class="item-detail">立即收藏最新寫真✨</div></li>
-<li><a href="https://www.bookwalker.com.tw/search?v=259&amp;order=sell_desc" target="_blank" rel="noopener noreferrer">集英社：日文寫真新刊上架</a><div class="item-detail">心動美圖不錯過，立即入手💕</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/BW261123heal" target="_blank" rel="noopener noreferrer">療癒提案：給生活一點新靈感</a><div class="item-detail">詩集散文 × 哲學心靈主題書展</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/20261120_spp_foolinght/9889" target="_blank" rel="noopener noreferrer">歡慶《愚者之夜》動畫播映！</a><div class="item-detail">系列作品限時77折起</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/20261120_spp_r18" target="_blank" rel="noopener noreferrer">尖端 成人話題展</a><div class="item-detail">精選漫畫79折起！</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/myacg20261123" target="_blank" rel="noopener noreferrer">買動漫男性向暢銷書展</a><div class="item-detail">指定作品送書架、書卡</div></li>
-<li><a href="https://www.bookwalker.com.tw/product/311748" target="_blank" rel="noopener noreferrer">《皎潔深宵之月》真人版電影上映</a><div class="item-detail">12/3前 期間限定套書8折！</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/GOT261120/9882" target="_blank" rel="noopener noreferrer">11.20-12.3 ジーオーティー</a><div class="item-detail">★ 超人氣寫真7折 ★</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/kadokawa20261120/9898?series_display=1" target="_blank" rel="noopener noreferrer">台灣角川熱門動畫化原作展</a><div class="item-detail">參展作品85折</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/gobooks_20261119" target="_blank" rel="noopener noreferrer">11.19-12.31《無所畏懼》</a><div class="item-detail">勵志書展單本88折、二本85折</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/gaeabooks_20261118" target="_blank" rel="noopener noreferrer">《音色穿透漫漶域》新書上市</a><div class="item-detail">11.18-12.18 單書85折、雙書82折</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/gaeabooks_261118" target="_blank" rel="noopener noreferrer">雪麗．湯瑪斯新書《圖書館員》</a><div class="item-detail">11.18-12.18 單書85折、雙書82折</div></li>
-<li><a href="https://www.bookwalker.com.tw/product/313512" target="_blank" rel="noopener noreferrer">《專致讀者》新書上市85折</a><div class="item-detail">異種科幻毒瘤30年評論與類型記憶</div></li>
-<li><a href="https://cp.bookwalker.com.tw/event/2026/20261115_bwmangacafe" target="_blank" rel="noopener noreferrer">歡迎來到B☆W漫畫喫茶店</a><div class="item-detail">11/15-12/15 玩就送優惠券&amp;獨家贈品</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/kadokawa20261113/9881?series_display=1" target="_blank" rel="noopener noreferrer">台灣角川✡輕小說得獎作品展</a><div class="item-detail">參展作品85折</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/Lessonoftheevil261111" target="_blank" rel="noopener noreferrer">11.11 新經典文化《惡之教典》</a><div class="item-detail">系列單書88折、套書85折</div></li>
-<li><a href="https://www.bookwalker.com.tw/product/312997" target="_blank" rel="noopener noreferrer">《微光人生》普立茲小說奬得主</a><div class="item-detail">11/11-12/10 新書上市88折</div></li>
-<li><a href="https://cp.bookwalker.com.tw/event/2026/20261109_madeinabyssmovie" target="_blank" rel="noopener noreferrer">劇場版 來自深淵 覺醒的神祕</a><div class="item-detail">多項優惠立即前往</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/apexpress_261106" target="_blank" rel="noopener noreferrer">《附身》新書上市</a><div class="item-detail">11.6-12.6 單書88折、雙書85折</div></li>
-<li><a href="https://cp.bookwalker.com.tw/event/2026/20261106_seishunbutayaroumovies" target="_blank" rel="noopener noreferrer">青春豬頭少年不會夢到親愛好朋友</a><div class="item-detail">電影書架免費領，原作限時85折</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/godzilla" target="_blank" rel="noopener noreferrer">積木文化《哥吉拉制霸七十年》</a><div class="item-detail">11.6-12.5 單書88折、雙書85折</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/YLib1106" target="_blank" rel="noopener noreferrer">遠流11月精選新書</a><div class="item-detail">11.6-12.6 新書各享85折</div></li>
-<li><a href="https://www.bookwalker.com.tw/product/312909" target="_blank" rel="noopener noreferrer">11.6 逗點《化身博士》</a><div class="item-detail">首月優惠單書85折！</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/udn261106/9830" target="_blank" rel="noopener noreferrer">11.6-12.6 中小學生讀物選介書展</a><div class="item-detail">消費滿299元，領卷現折20元！</div></li>
-<li><a href="https://www.bookwalker.com.tw/product/312840" target="_blank" rel="noopener noreferrer">《我又不是外人》新書上市85折</a><div class="item-detail">回到部落，真的就回到原鄉？</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/happybirthdaytonibel2026" target="_blank" rel="noopener noreferrer">創傷劇團．尼貝爾 2026生日慶</a><div class="item-detail">優惠券、書架封面免費領</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/gaeabooks_261104" target="_blank" rel="noopener noreferrer">11.4-12.4 《蝴蝶家族》新書上市</a><div class="item-detail">延伸書展單書88折，雙書82折</div></li>
-<li><a href="https://cp.bookwalker.com.tw/event/2023/20230110_dlsiteasmr" target="_blank" rel="noopener noreferrer">人氣DLsite聲音作品集合！</a><div class="item-detail">11/5-12/4 最高一千優惠！</div></li>
-<li><a href="https://www.bookwalker.com.tw/product/312491" target="_blank" rel="noopener noreferrer">11.2 葉揚 《謝謝你，我愛你》</a><div class="item-detail">淚中帶笑！最溫暖的家庭情書</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/twwomencomics20261103" target="_blank" rel="noopener noreferrer">她的視線與畫筆</a><div class="item-detail">11/4-4/25 女性漫畫家主題特展</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/locuspublishing_30" target="_blank" rel="noopener noreferrer">大塊文化三十周年慶</a><div class="item-detail">11.1-12.31 全書系85折</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/udnjp20y261101/9785" target="_blank" rel="noopener noreferrer">11.1-12.1 菁品文化20週年</a><div class="item-detail">🔥全書系特價99元🔥</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/cite_202612" target="_blank" rel="noopener noreferrer">城邦12月版權到期書展</a><div class="item-detail">特價最低99元！</div></li>
-<li><a href="https://www.bookwalker.com.tw/event/crescent_2026romance" target="_blank" rel="noopener noreferrer">姐拿的才不是苦命劇本！</a><div class="item-detail">10.23-12.20 新月文化愛情小說展</div></li>
-<li><a href="https://www.bookwalker.com.tw/search?v=37&amp;series_display=1&amp;order=sell_desc" target="_blank" rel="noopener noreferrer">布克全書系66折</a><div class="item-detail">1/1至12/31</div></li>
-</ul></div>
-<p><a href="https://www.bookwalker.com.tw/event" target="_blank" rel="noopener noreferrer">→ 前往官方活動頁</a></p>
+<ul class="official-links" aria-label="官方入口">
+<li><a href="https://www.bookwalker.com.tw/event" target="_blank" rel="noopener noreferrer">前往官方活動頁 <span aria-hidden="true">↗</span></a></li>
+</ul>
+<ul class="items" aria-label="活動清單">
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/search?v=884&amp;order=sell_desc" target="_blank" rel="noopener noreferrer">双葉社人氣女優寫真新刊上架！</a></div><div class="item-subtitle">瀬戸環奈、石川澪等➤立即收藏</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/search?v=1007&amp;order=sell_desc" target="_blank" rel="noopener noreferrer">小学館日文寫真新刊登場！</a></div><div class="item-subtitle">快來探索日系寫真的魅力 ❤</div></li>
+<li><div class="item-title"><a href="https://cp.bookwalker.com.tw/event/2026/20261201_spp_mayusakai" target="_blank" rel="noopener noreferrer">尖端45週年特別我推：酒井真由</a></div><div class="item-subtitle">限時75折起，買套書再送精美贈品</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/unitas_2026" target="_blank" rel="noopener noreferrer">12.1-12.31 聯合文學雜誌年末季</a></div><div class="item-subtitle">特價119元起！</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/bwptw_202612" target="_blank" rel="noopener noreferrer">12.1-12.31 商周全書系展75折起</a></div><div class="item-subtitle">切換玩家心態，破解人生卡關</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/mikazuki3_261201" target="_blank" rel="noopener noreferrer">三日月：GL漫畫輕小說展</a></div><div class="item-subtitle">單本88折、二本85折，漫畫95折</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/Kwokling261126/10037?detail=1" target="_blank" rel="noopener noreferrer">11.26-12.11 潘國靈紀年書展</a></div><div class="item-subtitle">限時單書85折、雙書82折！</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/kadokawaserial_20261201/9878?series_display=1" target="_blank" rel="noopener noreferrer">「有始有終」完結作強化月間！</a></div><div class="item-subtitle">指定完結連載作品 點數25倍送</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/comma261201" target="_blank" rel="noopener noreferrer">12.1-12.31 逗點16周年慶🎉</a></div><div class="item-subtitle">全書系單書88折！</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/cubepress_261128" target="_blank" rel="noopener noreferrer">《設計師一定要懂的基礎印刷學》</a></div><div class="item-subtitle">11.28-12.28 單書88折，雙書85折</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/product/314707" target="_blank" rel="noopener noreferrer">《22趟自由式》新書上市85折</a></div><div class="item-subtitle">BookTok年度暢銷書獎</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/product/314710" target="_blank" rel="noopener noreferrer">《害怕活下去的人》新書85折</a></div><div class="item-subtitle">什麼樣的人，才算真正活著？</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/product/314708" target="_blank" rel="noopener noreferrer">《你真的有看見自己的價值嗎？》</a></div><div class="item-subtitle">你的價值，再也不打折！</div></li>
+<li><div class="item-title"><a href="https://cp.bookwalker.com.tw/event/2026/20261127_kadokawa" target="_blank" rel="noopener noreferrer">台灣角川．精選講談社作品</a></div><div class="item-subtitle">85折 再送電子書卡</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/product/314517" target="_blank" rel="noopener noreferrer">《Toby King 托比王 2》新書上市</a></div><div class="item-subtitle">金漫獎年度漫畫獎續集上市！</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/product/314383" target="_blank" rel="noopener noreferrer">《覺知你已死亡》新書上市88折</a></div><div class="item-subtitle">去活著，也死去──且不留遺憾</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/product/314436" target="_blank" rel="noopener noreferrer">《錯置的靈魂》新書上市</a></div><div class="item-subtitle">不正常戀愛與非常規命案</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/search?series=14289" target="_blank" rel="noopener noreferrer">《萬節不復》系列新書上市</a></div><div class="item-subtitle">別人過節，他們過劫！</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/product/314437" target="_blank" rel="noopener noreferrer">《我在唐朝等嫁人》新書上市</a></div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/kodansha20261127/9949" target="_blank" rel="noopener noreferrer">11.27-12.10 講談社冬季寫真展 ➊</a></div><div class="item-subtitle">人氣日文寫真7折起！</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/product/314390" target="_blank" rel="noopener noreferrer">《巴黎時間》新書上市85折</a></div><div class="item-subtitle">讓每天都有自己的從容與講究</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/IRODORI20261201" target="_blank" rel="noopener noreferrer">12.1-12.31_IRODORI comics</a></div><div class="item-subtitle">聖誕限定｜單書82折、三書75折</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/cite_202701" target="_blank" rel="noopener noreferrer">城邦1月版權到期書展</a></div><div class="item-subtitle">1/31前特價最低99元！</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/20261125_doujinsi" target="_blank" rel="noopener noreferrer">悅文社精選同人誌75折！</a></div><div class="item-subtitle">11.25-12.15 限時優惠中</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/MTEX261125/9890" target="_blank" rel="noopener noreferrer">11.25-12.23 MTEX AV寫真的寶庫</a></div><div class="item-subtitle">上架紀念寫真展69折起！</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/product/314294" target="_blank" rel="noopener noreferrer">むじもり 老師BL新書上架！</a></div><div class="item-subtitle">天然呆後輩×傲嬌美男</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/maplebook1121" target="_blank" rel="noopener noreferrer">楓書坊【擺脫負擔，放鬆身心靈！】</a></div><div class="item-subtitle">11.21-12.21 單書85折、雙書8折</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/search?v=1275&amp;order=sell_desc" target="_blank" rel="noopener noreferrer">白夜書房寫真新刊上架！</a></div><div class="item-subtitle">立即收藏最新寫真✨</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/search?v=259&amp;order=sell_desc" target="_blank" rel="noopener noreferrer">集英社：日文寫真新刊上架</a></div><div class="item-subtitle">心動美圖不錯過，立即入手💕</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/BW261123heal" target="_blank" rel="noopener noreferrer">療癒提案：給生活一點新靈感</a></div><div class="item-subtitle">詩集散文 × 哲學心靈主題書展</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/20261120_spp_foolinght/9889" target="_blank" rel="noopener noreferrer">歡慶《愚者之夜》動畫播映！</a></div><div class="item-subtitle">系列作品限時77折起</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/20261120_spp_r18" target="_blank" rel="noopener noreferrer">尖端 成人話題展</a></div><div class="item-subtitle">精選漫畫79折起！</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/myacg20261123" target="_blank" rel="noopener noreferrer">買動漫男性向暢銷書展</a></div><div class="item-subtitle">指定作品送書架、書卡</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/product/311748" target="_blank" rel="noopener noreferrer">《皎潔深宵之月》真人版電影上映</a></div><div class="item-subtitle">12/3前 期間限定套書8折！</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/GOT261120/9882" target="_blank" rel="noopener noreferrer">11.20-12.3 ジーオーティー</a></div><div class="item-subtitle">★ 超人氣寫真7折 ★</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/kadokawa20261120/9898?series_display=1" target="_blank" rel="noopener noreferrer">台灣角川熱門動畫化原作展</a></div><div class="item-subtitle">參展作品85折</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/gobooks_20261119" target="_blank" rel="noopener noreferrer">11.19-12.31《無所畏懼》</a></div><div class="item-subtitle">勵志書展單本88折、二本85折</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/gaeabooks_20261118" target="_blank" rel="noopener noreferrer">《音色穿透漫漶域》新書上市</a></div><div class="item-subtitle">11.18-12.18 單書85折、雙書82折</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/gaeabooks_261118" target="_blank" rel="noopener noreferrer">雪麗．湯瑪斯新書《圖書館員》</a></div><div class="item-subtitle">11.18-12.18 單書85折、雙書82折</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/product/313512" target="_blank" rel="noopener noreferrer">《專致讀者》新書上市85折</a></div><div class="item-subtitle">異種科幻毒瘤30年評論與類型記憶</div></li>
+<li><div class="item-title"><a href="https://cp.bookwalker.com.tw/event/2026/20261115_bwmangacafe" target="_blank" rel="noopener noreferrer">歡迎來到B☆W漫畫喫茶店</a></div><div class="item-subtitle">11/15-12/15 玩就送優惠券&amp;獨家贈品</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/kadokawa20261113/9881?series_display=1" target="_blank" rel="noopener noreferrer">台灣角川✡輕小說得獎作品展</a></div><div class="item-subtitle">參展作品85折</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/Lessonoftheevil261111" target="_blank" rel="noopener noreferrer">11.11 新經典文化《惡之教典》</a></div><div class="item-subtitle">系列單書88折、套書85折</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/product/312997" target="_blank" rel="noopener noreferrer">《微光人生》普立茲小說奬得主</a></div><div class="item-subtitle">11/11-12/10 新書上市88折</div></li>
+<li><div class="item-title"><a href="https://cp.bookwalker.com.tw/event/2026/20261109_madeinabyssmovie" target="_blank" rel="noopener noreferrer">劇場版 來自深淵 覺醒的神祕</a></div><div class="item-subtitle">多項優惠立即前往</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/apexpress_261106" target="_blank" rel="noopener noreferrer">《附身》新書上市</a></div><div class="item-subtitle">11.6-12.6 單書88折、雙書85折</div></li>
+<li><div class="item-title"><a href="https://cp.bookwalker.com.tw/event/2026/20261106_seishunbutayaroumovies" target="_blank" rel="noopener noreferrer">青春豬頭少年不會夢到親愛好朋友</a></div><div class="item-subtitle">電影書架免費領，原作限時85折</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/godzilla" target="_blank" rel="noopener noreferrer">積木文化《哥吉拉制霸七十年》</a></div><div class="item-subtitle">11.6-12.5 單書88折、雙書85折</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/YLib1106" target="_blank" rel="noopener noreferrer">遠流11月精選新書</a></div><div class="item-subtitle">11.6-12.6 新書各享85折</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/product/312909" target="_blank" rel="noopener noreferrer">11.6 逗點《化身博士》</a></div><div class="item-subtitle">首月優惠單書85折！</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/udn261106/9830" target="_blank" rel="noopener noreferrer">11.6-12.6 中小學生讀物選介書展</a></div><div class="item-subtitle">消費滿299元，領卷現折20元！</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/product/312840" target="_blank" rel="noopener noreferrer">《我又不是外人》新書上市85折</a></div><div class="item-subtitle">回到部落，真的就回到原鄉？</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/happybirthdaytonibel2026" target="_blank" rel="noopener noreferrer">創傷劇團．尼貝爾 2026生日慶</a></div><div class="item-subtitle">優惠券、書架封面免費領</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/gaeabooks_261104" target="_blank" rel="noopener noreferrer">11.4-12.4 《蝴蝶家族》新書上市</a></div><div class="item-subtitle">延伸書展單書88折，雙書82折</div></li>
+<li><div class="item-title"><a href="https://cp.bookwalker.com.tw/event/2023/20230110_dlsiteasmr" target="_blank" rel="noopener noreferrer">人氣DLsite聲音作品集合！</a></div><div class="item-subtitle">11/5-12/4 最高一千優惠！</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/product/312491" target="_blank" rel="noopener noreferrer">11.2 葉揚 《謝謝你，我愛你》</a></div><div class="item-subtitle">淚中帶笑！最溫暖的家庭情書</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/twwomencomics20261103" target="_blank" rel="noopener noreferrer">她的視線與畫筆</a></div><div class="item-subtitle">11/4-4/25 女性漫畫家主題特展</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/locuspublishing_30" target="_blank" rel="noopener noreferrer">大塊文化三十周年慶</a></div><div class="item-subtitle">11.1-12.31 全書系85折</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/udnjp20y261101/9785" target="_blank" rel="noopener noreferrer">11.1-12.1 菁品文化20週年</a></div><div class="item-subtitle">🔥全書系特價99元🔥</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/cite_202612" target="_blank" rel="noopener noreferrer">城邦12月版權到期書展</a></div><div class="item-subtitle">特價最低99元！</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/event/crescent_2026romance" target="_blank" rel="noopener noreferrer">姐拿的才不是苦命劇本！</a></div><div class="item-subtitle">10.23-12.20 新月文化愛情小說展</div></li>
+<li><div class="item-title"><a href="https://www.bookwalker.com.tw/search?v=37&amp;series_display=1&amp;order=sell_desc" target="_blank" rel="noopener noreferrer">布克全書系66折</a></div><div class="item-subtitle">1/1至12/31</div></li>
+</ul>
+</section>
+<section class="platform" id="kobo" aria-labelledby="kobo-title">
+<h2 id="kobo-title">Kobo</h2>
 
-</section><hr>
-<section class="platform">
-<h2>Kobo</h2>
-<p class="meta">模式：入口模式</p>
-<p class="meta">備註：入口模式，提供官方優惠書展與補充入口</p>
+<ul class="official-links" aria-label="官方入口">
+<li><a href="https://www.kobo.com/zh/blog/booklist_promotion-featured-books" target="_blank" rel="noopener noreferrer">Kobo 優惠書展 <span aria-hidden="true">↗</span></a></li>
+<li><a href="https://www.kobo.com/zh/blog/tag/%E4%B9%9D%E4%B9%9D%E6%9B%B8%E5%96%AE" target="_blank" rel="noopener noreferrer">Kobo 九九書單 <span aria-hidden="true">↗</span></a></li>
+<li><a href="https://www.kobo.com/zh/blog/booklist_exclusive-bookpromotion" target="_blank" rel="noopener noreferrer">Kobo 獨家優惠 <span aria-hidden="true">↗</span></a></li>
+</ul>
 
-<p class="status">入口模式：僅提供官方頁面連結。</p>
+</section>
+<section class="platform" id="readmoo" aria-labelledby="readmoo-title">
+<h2 id="readmoo-title">Readmoo</h2>
 
-<p><a href="https://www.kobo.com/zh/blog/booklist_promotion-featured-books" target="_blank" rel="noopener noreferrer">Kobo 優惠書展</a></p>
-<div class="extra-links"><strong>補充入口</strong><ul>
-<li><a href="https://www.kobo.com/zh/blog/tag/%E4%B9%9D%E4%B9%9D%E6%9B%B8%E5%96%AE" target="_blank" rel="noopener noreferrer">Kobo 九九書單</a><div class="extra-note">補充入口，不納入活動清單、新活動判定或活動數量</div></li>
-<li><a href="https://www.kobo.com/zh/blog/booklist_exclusive-bookpromotion" target="_blank" rel="noopener noreferrer">Kobo 獨家優惠</a><div class="extra-note">補充入口，不納入活動清單、新活動判定或活動數量</div></li>
-</ul></div>
-</section><hr>
-<section class="platform">
-<h2>Readmoo</h2>
-<p class="meta">模式：入口模式</p>
-<p class="meta">備註：入口模式，不嘗試繞過 403 或反機器人機制</p>
+<ul class="official-links" aria-label="官方入口">
+<li><a href="https://readmoo.com/campaign/activities" target="_blank" rel="noopener noreferrer">前往官方活動頁 <span aria-hidden="true">↗</span></a></li>
+<li><a href="https://readmoo.com/campaign/specialoffer/index" target="_blank" rel="noopener noreferrer">Readmoo 每日優惠 <span aria-hidden="true">↗</span></a></li>
+</ul>
 
-<p class="status">入口模式：僅提供官方頁面連結。</p>
+</section>
+<section class="platform" id="hyread" aria-labelledby="hyread-title">
+<h2 id="hyread-title">HyRead</h2>
 
-<p><a href="https://readmoo.com/campaign/activities" target="_blank" rel="noopener noreferrer">→ 前往官方活動頁</a></p>
-<div class="extra-links"><strong>補充入口</strong><ul>
-<li><a href="https://readmoo.com/campaign/specialoffer/index" target="_blank" rel="noopener noreferrer">Readmoo 每日優惠</a><div class="extra-note">補充入口，不納入活動清單、新活動判定或活動數量</div></li>
-</ul></div>
-</section><hr>
-<section class="platform">
-<h2>HyRead</h2>
-<p class="meta">模式：入口模式</p>
-<p class="meta">備註：入口模式，不使用猜測式 parser</p>
+<ul class="official-links" aria-label="官方入口">
+<li><a href="https://ebook.hyread.com.tw/Template/store/event_list.jsp" target="_blank" rel="noopener noreferrer">前往官方活動頁 <span aria-hidden="true">↗</span></a></li>
+<li><a href="https://ebook.hyread.com.tw/Template/store/eventPage.jsp?id=1200" target="_blank" rel="noopener noreferrer">HyRead 週末快閃99 <span aria-hidden="true">↗</span></a></li>
+</ul>
 
-<p class="status">入口模式：僅提供官方頁面連結。</p>
+</section>
+<section class="platform" id="books" aria-labelledby="books-title">
+<h2 id="books-title">博客來</h2>
 
-<p><a href="https://ebook.hyread.com.tw/Template/store/event_list.jsp" target="_blank" rel="noopener noreferrer">→ 前往官方活動頁</a></p>
-<div class="extra-links"><strong>補充入口</strong><ul>
-<li><a href="https://ebook.hyread.com.tw/Template/store/eventPage.jsp?id=1200" target="_blank" rel="noopener noreferrer">HyRead 週末快閃99</a><div class="extra-note">補充入口，不納入活動清單、新活動判定或活動數量</div></li>
-</ul></div>
-</section><hr>
-<section class="platform">
-<h2>博客來</h2>
-<p class="meta">模式：入口模式</p>
-<p class="meta">備註：入口模式，不解析商品、榜單或預告</p>
+<ul class="official-links" aria-label="官方入口">
+<li><a href="https://activity.books.com.tw/crosscat/show/A00000062854?loc=mood_001" target="_blank" rel="noopener noreferrer">前往官方活動頁 <span aria-hidden="true">↗</span></a></li>
+<li><a href="https://www.books.com.tw/web/ebook" target="_blank" rel="noopener noreferrer">博客來電子書館 <span aria-hidden="true">↗</span></a></li>
+</ul>
 
-<p class="status">入口模式：僅提供官方頁面連結。</p>
-
-<p><a href="https://activity.books.com.tw/crosscat/show/A00000062854?loc=mood_001" target="_blank" rel="noopener noreferrer">→ 前往官方活動頁</a></p>
-<div class="extra-links"><strong>補充入口</strong><ul>
-<li><a href="https://www.books.com.tw/web/ebook" target="_blank" rel="noopener noreferrer">博客來電子書館</a><div class="extra-note">補充入口，不納入活動清單、新活動判定或活動數量</div></li>
-</ul></div>
-</section><hr>
+</section>
 </main>
-<footer>v2 僅整理指定官方活動頁及入口；不計券後價、單書比價或推薦。補充入口不列入活動數量及新增判定。</footer></body></html>
+<footer>僅整理指定官方活動頁及入口；不計券後價、單書比價或推薦。</footer></body></html>

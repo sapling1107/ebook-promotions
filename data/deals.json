@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "parser_version": 4,
-  "updated_at": "2026-12-01T18:38+08:00",
+  "updated_at": "2026-12-01T19:10+08:00",
   "has_new_items": true,
   "new_platforms": [
     "Pubu"
@@ -35,7 +35,7 @@
           "title": "禾馬 12 月全書系 7 折起書展",
           "subtitle": null,
           "period_text": "有效期限2026-12-01 ~ 2026-12-31",
-          "url": "https://www.pubu.com.tw/campaign/event/homer1201",
+          "url": "https://www.pubu.com.tw/store/11",
           "is_new": true
         },
         {
