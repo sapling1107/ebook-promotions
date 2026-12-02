@@ -697,87 +697,97 @@ main { display: grid; gap: 16px; }
 .item-subtitle, .item-period { margin-top: 2px; }
 .new-badge { margin-right: .3em; white-space: nowrap; }
 footer { margin-top: 16px; }
-:root { --nav-control: max(44px, 2.75rem); }
-@media (min-width: 1280px) {
-  .page { max-width: 1272px; padding: 32px 64px; }
-  .page-layout {
-    display: grid;
-    grid-template-columns: 144px minmax(0, 980px);
-    align-items: start;
-    gap: 20px;
-    margin-top: 20px;
-  }
-  .platform-nav {
-    position: sticky;
-    top: 16px;
-    display: grid;
-    gap: 8px;
-    max-height: calc(100vh - 32px);
-    max-height: calc(100dvh - 32px);
-    overflow-y: auto;
-    padding: 6px;
-    scroll-padding-block: 6px;
-  }
-  .platform-nav .back-to-top {
-    position: fixed;
-    right: 8px;
-    bottom: 16px;
-  }
+:root {
+  --nav-control: max(44px, 2.75rem);
+  --dock-gap: 8px;
+  --dock-padding: 8px;
+  --dock-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --dock-height: calc(3 * var(--nav-control) + 2 * var(--dock-gap) + 2 * var(--dock-padding) + 1px + var(--dock-safe-bottom));
 }
-@media (width < 1280px) {
-  :root {
-    --dock-gap: 8px;
-    --dock-padding: 8px;
-    --dock-safe-bottom: env(safe-area-inset-bottom, 0px);
-    --dock-height: calc(3 * var(--nav-control) + 2 * var(--dock-gap) + 2 * var(--dock-padding) + 1px + var(--dock-safe-bottom));
-  }
-  /* Give the page its own scrollport so the fixed controls never cover it. */
-  .page-scroll {
-    position: fixed;
-    inset: 0 0 var(--dock-height);
-    overflow-y: auto;
-    scroll-padding-block: 8px;
-  }
-  .page {
-    max-width: 1020px;
-    padding: max(32px, env(safe-area-inset-top, 0px))
+/* Keep the fixed navigation outside the content scrollport. */
+.page-scroll {
+  position: fixed;
+  inset: 0 0 var(--dock-height);
+  overflow-y: auto;
+  scroll-padding-block: 8px;
+}
+.page-content {
+  max-width: 1020px;
+  margin-inline: auto;
+  padding: max(32px, env(safe-area-inset-top, 0px))
       max(20px, env(safe-area-inset-right, 0px))
       32px max(20px, env(safe-area-inset-left, 0px));
-  }
-  .page-layout { margin-top: 20px; }
-  .platform-nav {
-    position: fixed;
-    inset: auto 0 0;
-    z-index: 1;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-rows: repeat(3, var(--nav-control));
-    gap: var(--dock-gap);
-    padding: var(--dock-padding) max(12px, env(safe-area-inset-right, 0px))
+}
+.page-content main { margin-top: 20px; }
+.platform-nav {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(3, var(--nav-control));
+  gap: var(--dock-gap);
+  padding: var(--dock-padding) max(12px, env(safe-area-inset-right, 0px))
       calc(var(--dock-padding) + var(--dock-safe-bottom))
       max(12px, env(safe-area-inset-left, 0px));
-    background: var(--page);
-    border-top: 1px solid var(--border);
-  }
-  .platform-nav a {
-    display: grid;
-    place-items: center;
-    min-width: 0;
-    padding: 0 4px;
-    line-height: 1.1;
-  }
-  .platform-nav a:nth-child(-n+3) { grid-row: 2; }
-  .platform-nav a:nth-child(n+4):nth-child(-n+6) { grid-row: 3; }
-  .platform-nav .back-to-top { grid-area: 1 / 3; justify-self: end; }
-  .platform-nav .back-to-top-text { display: none; }
+  background: var(--page);
+  border-top: 1px solid var(--border);
 }
+.platform-nav a {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  padding: 0 4px;
+  line-height: 1.1;
+}
+.platform-nav > :nth-child(-n+3) { grid-row: 2; }
+.platform-nav > :nth-child(n+4) { grid-row: 3; }
+.platform-nav .back-to-top { grid-area: 1 / 3; justify-self: end; }
+.platform-nav .back-to-top-text { display: none; }
 @media (max-width: 480px) {
-  .page {
+  .page-content {
     padding: max(20px, env(safe-area-inset-top, 0px))
       max(12px, env(safe-area-inset-right, 0px))
       20px max(12px, env(safe-area-inset-left, 0px));
   }
   .platform { padding: 14px; }
+}
+@media (min-width: 1280px) {
+  .page {
+    display: grid;
+    grid-template-columns: 144px minmax(0, 980px);
+    grid-template-areas: "header header" "nav main" "footer footer";
+    align-items: start;
+    column-gap: 20px;
+    max-width: 1272px;
+    padding: 32px 64px;
+  }
+  .page-scroll, .page-content { display: contents; }
+  .page-content header { grid-area: header; margin-bottom: 20px; }
+  .page-content main { grid-area: main; margin-top: 0; }
+  .page-content footer { grid-area: footer; }
+  .platform-nav {
+    grid-area: nav;
+    position: sticky;
+    inset: 16px auto auto;
+    z-index: auto;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    max-height: calc(100vh - 32px);
+    max-height: calc(100dvh - 32px);
+    overflow-y: auto;
+    padding: 6px;
+    scroll-padding-block: 6px;
+    border: 0;
+  }
+  .platform-nav > :nth-child(n) { grid-area: auto; }
+  .platform-nav a { padding: 8px 12px; line-height: inherit; }
+  .platform-nav .back-to-top-text { display: grid; }
+  .platform-nav .back-to-top {
+    position: fixed;
+    right: 8px;
+    bottom: 16px;
+  }
 }
 </style>
 </head>
@@ -914,16 +924,15 @@ def render_document(payload: dict[str, Any]) -> str:
     return "\n".join(
         [
             render_header(),
-            '<div class="page-scroll"><div class="page">',
-            render_summary(payload),
-            '<div class="page-layout">',
+            '<div class="page">',
             render_platform_nav(platforms),
+            '<div class="page-scroll"><div class="page-content">',
+            render_summary(payload),
             "<main>",
             sections,
             "</main>",
-            "</div>",
             render_footer(),
-            "</div></div></body></html>",
+            "</div></div></div></body></html>",
         ]
     )
 
