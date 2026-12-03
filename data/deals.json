@@ -1,10 +1,11 @@
 {
   "schema_version": 2,
   "parser_version": 4,
-  "updated_at": "2026-12-02T21:47+08:00",
+  "updated_at": "2026-12-04T02:01+08:00",
   "has_new_items": true,
   "new_platforms": [
-    "Pubu"
+    "Pubu",
+    "BookWalker"
   ],
   "platforms": [
     {
@@ -18,6 +19,27 @@
       "error": null,
       "items": [
         {
+          "title": "大君夫人劇本集新書上市｜延伸書展88折",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-04 ~ 2026-12-24",
+          "url": "https://www.pubu.com.tw/campaign/event/kadokawa1204",
+          "is_new": true
+        },
+        {
+          "title": "暮想x渡邊傳媒 二次元VS三次元79折",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-04 ~ 2026-12-28",
+          "url": "https://www.pubu.com.tw/campaign/event/watanabe202612",
+          "is_new": true
+        },
+        {
+          "title": "2026年度暢銷榜│任選3本輸碼75折起",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-03 ~ 2027-02-28",
+          "url": "https://www.pubu.com.tw/campaign/event/2026bestsellers",
+          "is_new": true
+        },
+        {
           "title": "蓋亞《親愛的暴徒 1》新書延伸書展85折",
           "subtitle": null,
           "period_text": "有效期限2026-12-02 ~ 2027-01-02",
@@ -29,7 +51,7 @@
           "subtitle": null,
           "period_text": "有效期限2026-12-02 ~ 2026-12-31",
           "url": "https://www.pubu.com.tw/campaign/event/buffett1202",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "2026年度之最・角川暢銷金榜│79折起",
@@ -106,7 +128,7 @@
           "subtitle": null,
           "period_text": "有效期限2026-12-01 ~ 2027-01-11",
           "url": "https://www.pubu.com.tw/campaign/event/tipi1201",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "柿子文化全書系展單書88折、有聲書79折",
@@ -162,28 +184,28 @@
           "subtitle": null,
           "period_text": "有效期限2026-11-29 ~ 2026-12-26",
           "url": "https://www.pubu.com.tw/campaign/event/manga-bu-wan-vol-001",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "尚未奏響的世界末日序曲│九夏百合作85折",
           "subtitle": null,
           "period_text": "有效期限2026-11-27 ~ 2026-12-17",
           "url": "https://www.pubu.com.tw/campaign/event/apocalypse-yuri",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "橡樹之下3｜小說漫畫套書77折、單書88折",
           "subtitle": null,
           "period_text": "有效期限2026-11-27 ~ 2026-12-17",
           "url": "https://www.pubu.com.tw/campaign/event/under-the-oak-tree",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "鈴木光司《邊緣》｜上下集單書 88 折",
           "subtitle": null,
           "period_text": "有效期限2026-11-27 ~ 2026-12-17",
           "url": "https://www.pubu.com.tw/campaign/event/edge1127",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Pubook Mobile 限時優惠",
@@ -197,7 +219,7 @@
           "subtitle": null,
           "period_text": "有效期限2026-11-25 ~ 2026-12-31",
           "url": "https://www.pubu.com.tw/campaign/event/azothbooks1125",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Pubook Mobile x 《飢餓遊戲》$8390",
@@ -211,14 +233,14 @@
           "subtitle": null,
           "period_text": "有效期限2026-11-23 ~ 2026-12-31",
           "url": "https://www.pubu.com.tw/campaign/event/ryoritaiwan1123",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "11月次元交會⚔️：熱門動畫原作展85折",
           "subtitle": null,
           "period_text": "有效期限2026-11-20 ~ 2026-12-10",
           "url": "https://www.pubu.com.tw/campaign/event/kadokawa1120",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "閱讀打造更好的自己│自我成長展88折",
@@ -232,28 +254,7 @@
           "subtitle": null,
           "period_text": "有效期限2026-11-20 ~ 2026-12-11",
           "url": "https://www.pubu.com.tw/campaign/event/spp1120-2",
-          "is_new": true
-        },
-        {
-          "title": "事業、感情、黃賭毒│尖端成人話題展79折",
-          "subtitle": null,
-          "period_text": "有效期限2026-11-20 ~ 2026-12-09",
-          "url": "https://www.pubu.com.tw/campaign/event/spp1120-1",
           "is_new": false
-        },
-        {
-          "title": "無所畏懼│高寶勵志書展單本85折起",
-          "subtitle": null,
-          "period_text": "有效期限2026-11-19 ~ 2026-12-31",
-          "url": "https://www.pubu.com.tw/campaign/event/gobooks1119",
-          "is_new": true
-        },
-        {
-          "title": "《沙丘》電影書衣珍藏版│套書75折起",
-          "subtitle": null,
-          "period_text": "有效期限2026-11-18 ~ 2027-01-03",
-          "url": "https://www.pubu.com.tw/campaign/event/commonmaster1118",
-          "is_new": true
         }
       ],
       "extra_links": [
@@ -274,6 +275,48 @@
       "http_status": 200,
       "error": null,
       "items": [
+        {
+          "title": "【會員日】全館79折起",
+          "subtitle": "滿1500元再88折",
+          "period_text": null,
+          "url": "https://cp.bookwalker.com.tw/event/2026/20261204_member12aws",
+          "is_new": true
+        },
+        {
+          "title": "2026 尖端藍月祭79折起",
+          "subtitle": "買參展書再送手機桌布",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/20261204_spp_bluemoon",
+          "is_new": true
+        },
+        {
+          "title": "《密室偏愛時代的殺人》",
+          "subtitle": "12.4-12.10 限時99元！",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/product/255709",
+          "is_new": true
+        },
+        {
+          "title": "12.4-12.28 暮想出版 X 渡邊傳媒",
+          "subtitle": "二次元 vs 三次元的無碼對決❤️",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/Ecchiya261204",
+          "is_new": true
+        },
+        {
+          "title": "台灣女神「雨波」寫真新刊上架",
+          "subtitle": "百變造型一次收藏❤️‍🔥",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/product/315504",
+          "is_new": true
+        },
+        {
+          "title": "12.3 寶瓶《有界線的陪伴》",
+          "subtitle": "上市首月，推薦雙書合購85折！",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/aquarius261203/10041?detail=1",
+          "is_new": true
+        },
         {
           "title": "台灣角川 2026暢銷金榜",
           "subtitle": "選書79折",
@@ -534,20 +577,6 @@
           "is_new": false
         },
         {
-          "title": "《皎潔深宵之月》真人版電影上映",
-          "subtitle": "12/3前 期間限定套書8折！",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/product/311748",
-          "is_new": false
-        },
-        {
-          "title": "11.20-12.3 ジーオーティー",
-          "subtitle": "★ 超人氣寫真7折 ★",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/GOT261120/9882",
-          "is_new": false
-        },
-        {
           "title": "台灣角川熱門動畫化原作展",
           "subtitle": "參展作品85折",
           "period_text": null,
@@ -587,13 +616,6 @@
           "subtitle": "11/15-12/15 玩就送優惠券&獨家贈品",
           "period_text": null,
           "url": "https://cp.bookwalker.com.tw/event/2026/20261115_bwmangacafe",
-          "is_new": false
-        },
-        {
-          "title": "台灣角川✡輕小說得獎作品展",
-          "subtitle": "參展作品85折",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/kadokawa20261113/9881?series_display=1",
           "is_new": false
         },
         {
@@ -685,13 +707,6 @@
           "subtitle": "11/5-12/4 最高一千優惠！",
           "period_text": null,
           "url": "https://cp.bookwalker.com.tw/event/2023/20230110_dlsiteasmr",
-          "is_new": false
-        },
-        {
-          "title": "11.2 葉揚 《謝謝你，我愛你》",
-          "subtitle": "淚中帶笑！最溫暖的家庭情書",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/product/312491",
           "is_new": false
         },
         {
