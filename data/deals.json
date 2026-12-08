@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "parser_version": 4,
-  "updated_at": "2026-12-07T06:44+08:00",
+  "updated_at": "2026-12-08T12:56+08:00",
   "has_new_items": true,
   "new_platforms": [
     "Pubu",
@@ -19,25 +19,32 @@
       "error": null,
       "items": [
         {
+          "title": "CircleChange偶像寫真展6折",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-08 ~ 2027-03-08",
+          "url": "https://www.pubu.com.tw/campaign/event/circlechange1208",
+          "is_new": true
+        },
+        {
           "title": "尖端2026數位藍月祭│BL書系79折",
           "subtitle": null,
           "period_text": "有效期限2026-12-07 ~ 2027-01-03",
           "url": "https://www.pubu.com.tw/campaign/event/spp-bluemoon2026",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "皇冠12月第二波新書88折－《蒼蠅法則》",
           "subtitle": null,
           "period_text": "有效期限2026-12-07 ~ 2026-12-31",
           "url": "https://www.pubu.com.tw/ebook/713827",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "皇冠12月第二波新書88折－知念套書",
           "subtitle": null,
           "period_text": "有效期限2026-12-07 ~ 2026-12-31",
           "url": "https://www.pubu.com.tw/combo/713884",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Pubook Mobile 限時優惠",
@@ -248,13 +255,6 @@
           "period_text": "有效期限2026-11-27 ~ 2026-12-17",
           "url": "https://www.pubu.com.tw/campaign/event/under-the-oak-tree",
           "is_new": false
-        },
-        {
-          "title": "鈴木光司《邊緣》｜上下集單書 88 折",
-          "subtitle": null,
-          "period_text": "有效期限2026-11-27 ~ 2026-12-17",
-          "url": "https://www.pubu.com.tw/campaign/event/edge1127",
-          "is_new": false
         }
       ],
       "extra_links": [
@@ -280,6 +280,20 @@
           "subtitle": "參加測驗送優惠券&書架",
           "period_text": null,
           "url": "https://cp.bookwalker.com.tw/event/2026/20261207_drlifesucks_wintertrip",
+          "is_new": false
+        },
+        {
+          "title": "光文社：日文寫真新刊上架",
+          "subtitle": "最新人氣寫真別錯過✨",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/search?series_display=1&v=875&order=sell_desc",
+          "is_new": true
+        },
+        {
+          "title": "12.8《嚮蜜鴷的呼喚》新書活動",
+          "subtitle": "首月單書85折、雙書82折！",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/Knowledge2612080108/10065?detail=1",
           "is_new": true
         },
         {
@@ -294,14 +308,14 @@
           "subtitle": "12.7-12.27 買再送書卡！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/20261207_gui/9969?detail=1&series_display=1",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "《華頓商學院的高效談判學》",
           "subtitle": "12.7-1.6 單書88折、雙書85折",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/ecotrend_261207",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "《讓人有點在意的粗糙》",
@@ -316,6 +330,13 @@
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/apexpress_261205",
           "is_new": false
+        },
+        {
+          "title": "藝起動筆：開啟你的繪畫日常",
+          "subtitle": "繪畫工具書單書88折、雙書8折",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/maplebook1208",
+          "is_new": true
         },
         {
           "title": "DLsite特別合作 兌換超值折價券！",
