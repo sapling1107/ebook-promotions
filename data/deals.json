@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "parser_version": 4,
-  "updated_at": "2026-12-08T12:56+08:00",
+  "updated_at": "2026-12-09T09:47+08:00",
   "has_new_items": true,
   "new_platforms": [
     "Pubu",
@@ -19,11 +19,18 @@
       "error": null,
       "items": [
         {
+          "title": "聯合線上《引狼入室》《冰雪期媛》79折",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-09 ~ 2027-02-09",
+          "url": "https://www.pubu.com.tw/campaign/event/udn20261209",
+          "is_new": true
+        },
+        {
           "title": "CircleChange偶像寫真展6折",
           "subtitle": null,
           "period_text": "有效期限2026-12-08 ~ 2027-03-08",
           "url": "https://www.pubu.com.tw/campaign/event/circlechange1208",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "尖端2026數位藍月祭│BL書系79折",
@@ -248,13 +255,6 @@
           "period_text": "有效期限2026-11-27 ~ 2026-12-17",
           "url": "https://www.pubu.com.tw/campaign/event/apocalypse-yuri",
           "is_new": false
-        },
-        {
-          "title": "橡樹之下3｜小說漫畫套書77折、單書88折",
-          "subtitle": null,
-          "period_text": "有效期限2026-11-27 ~ 2026-12-17",
-          "url": "https://www.pubu.com.tw/campaign/event/under-the-oak-tree",
-          "is_new": false
         }
       ],
       "extra_links": [
@@ -276,6 +276,13 @@
       "error": null,
       "items": [
         {
+          "title": "未來數位年末感謝祭一日5折",
+          "subtitle": "結帳金額滿699元再送電子書架！",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/Futuredigi261209",
+          "is_new": true
+        },
+        {
           "title": "醫師休診中，冬季出遊去！",
           "subtitle": "參加測驗送優惠券&書架",
           "period_text": null,
@@ -283,18 +290,60 @@
           "is_new": false
         },
         {
+          "title": "《接下來是成人的時間》",
+          "subtitle": "熱門連載系列上市",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/serial/43926",
+          "is_new": true
+        },
+        {
+          "title": "12.9-1.9《失重 4 (完)》系列完結",
+          "subtitle": "電子書獨家：作者親錄創作幕後",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/gaeabooks_20261209",
+          "is_new": true
+        },
+        {
+          "title": "12.9-1.9《墨水與符印2 紙與血》",
+          "subtitle": "單書85折、雙書82折、套書79折",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/gaeabooks_261209",
+          "is_new": true
+        },
+        {
+          "title": "腐店長Asa冬季BL秘密讀書會",
+          "subtitle": "免費領書架&優惠券",
+          "period_text": null,
+          "url": "https://cp.bookwalker.com.tw/event/2026/20261209_asa",
+          "is_new": true
+        },
+        {
+          "title": "《荷止微甜》邊荷律影像紀實",
+          "subtitle": "買就送側拍花絮影音！",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/product/316316",
+          "is_new": true
+        },
+        {
+          "title": "2/9前《引狼入室》、《冰雪期媛》",
+          "subtitle": "推薦作品單書79折、雙書75折！",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/udn20261209/10040",
+          "is_new": true
+        },
+        {
           "title": "光文社：日文寫真新刊上架",
           "subtitle": "最新人氣寫真別錯過✨",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/search?series_display=1&v=875&order=sell_desc",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "12.8《嚮蜜鴷的呼喚》新書活動",
           "subtitle": "首月單書85折、雙書82折！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/Knowledge2612080108/10065?detail=1",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "12.5-12.31 尖端12月精選推薦",
@@ -336,7 +385,7 @@
           "subtitle": "繪畫工具書單書88折、雙書8折",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/maplebook1208",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "DLsite特別合作 兌換超值折價券！",
