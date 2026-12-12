@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "parser_version": 4,
-  "updated_at": "2026-12-11T16:00+08:00",
+  "updated_at": "2026-12-12T16:08+08:00",
   "has_new_items": true,
   "new_platforms": [
     "Pubu",
@@ -23,7 +23,7 @@
           "subtitle": null,
           "period_text": "有效期限2026-12-11 ~ 2026-12-31",
           "url": "https://www.pubu.com.tw/campaign/event/content/690400",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Pubu限時$99倒數禮物日曆",
@@ -31,6 +31,13 @@
           "period_text": "有效期限2026-12-11 ~ 2026-12-31",
           "url": "https://pubu99select.my.canva.site/pubu2026xmas",
           "is_new": false
+        },
+        {
+          "title": "我們的藍調時光",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-11 ~ 2026-12-20",
+          "url": "https://www.pubu.com.tw/ebook/390170",
+          "is_new": true
         },
         {
           "title": "雙12快閃優惠 全館3本75折起",
@@ -44,14 +51,14 @@
           "subtitle": null,
           "period_text": "有效期限2026-12-11 ~ 2026-12-12",
           "url": "https://www.pubu.com.tw/campaign/event/pubook",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "我在意的對象並不是男人｜單本85折",
           "subtitle": null,
           "period_text": "有效期限2026-12-11 ~ 2026-12-31",
           "url": "https://www.pubu.com.tw/campaign/event/kadokawa1211",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "《遠方而來的光》新書 88 折",
@@ -255,13 +262,6 @@
           "period_text": "有效期限2026-12-01 ~ 2027-01-31",
           "url": "https://www.pubu.com.tw/campaign/event/persimmonbooks1201",
           "is_new": false
-        },
-        {
-          "title": "禾馬 12 月全書系 7 折起書展",
-          "subtitle": null,
-          "period_text": "有效期限2026-12-01 ~ 2026-12-31",
-          "url": "https://www.pubu.com.tw/campaign/event/homer1202",
-          "is_new": false
         }
       ],
       "extra_links": [
@@ -287,7 +287,7 @@
           "subtitle": "滿1,000元再折100元！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/leaderboard/month/index",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "醫師休診中，冬季出遊去！",
@@ -297,25 +297,32 @@
           "is_new": false
         },
         {
+          "title": "《奇蹟寄物商》系列套書上市",
+          "subtitle": "12.12-1.11 單書88折、雙書85折",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/marcopolo_261212",
+          "is_new": true
+        },
+        {
           "title": "12.11-12.13 快閃3天！",
           "subtitle": "GOT創立30週年紀念寫真展7折",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/GOT261211/10056",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "講談社冬季日文寫真展（第2彈）",
           "subtitle": "12/24前參展作品最低下殺3折！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/kodansha261211",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "12.11-12.22 プレステージ出版",
           "subtitle": "人氣日文寫真5折起！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/PRESTIGE261211",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "12.10-1.9《癮溺者》新書85折",
@@ -357,7 +364,7 @@
           "subtitle": "選書85折再送書卡",
           "period_text": null,
           "url": "https://cp.bookwalker.com.tw/event/2026/20261211_kadokawa",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "腐店長Asa冬季BL秘密讀書會",
@@ -542,13 +549,6 @@
           "is_new": false
         },
         {
-          "title": "11.26-12.11 潘國靈紀年書展",
-          "subtitle": "限時單書85折、雙書82折！",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/Kwokling261126/10037?detail=1",
-          "is_new": false
-        },
-        {
           "title": "「有始有終」完結作強化月間！",
           "subtitle": "指定完結連載作品 點數25倍送",
           "period_text": null,
@@ -696,13 +696,6 @@
           "is_new": false
         },
         {
-          "title": "歡慶《愚者之夜》動畫播映！",
-          "subtitle": "系列作品限時77折起",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/20261120_spp_foolinght/9889",
-          "is_new": false
-        },
-        {
           "title": "買動漫男性向暢銷書展",
           "subtitle": "指定作品送書架、書卡",
           "period_text": null,
@@ -742,13 +735,6 @@
           "subtitle": "11/15-12/15 玩就送優惠券&獨家贈品",
           "period_text": null,
           "url": "https://cp.bookwalker.com.tw/event/2026/20261115_bwmangacafe",
-          "is_new": false
-        },
-        {
-          "title": "11.11 新經典文化《惡之教典》",
-          "subtitle": "系列單書88折、套書85折",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/Lessonoftheevil261111",
           "is_new": false
         },
         {
