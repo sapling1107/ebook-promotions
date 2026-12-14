@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
   "parser_version": 4,
-  "updated_at": "2026-12-13T14:21+08:00",
+  "updated_at": "2026-12-14T14:19+08:00",
   "has_new_items": true,
   "new_platforms": [
-    "Pubu"
+    "BookWalker"
   ],
   "platforms": [
     {
@@ -18,11 +18,25 @@
       "error": null,
       "items": [
         {
+          "title": "天天都是會員日 4本79折起",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-14 ~ 2026-12-31",
+          "url": "https://www.pubu.com.tw/",
+          "is_new": false
+        },
+        {
+          "title": "我們的藍調時光",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-11 ~ 2026-12-31",
+          "url": "https://www.pubu.com.tw/ebook/390170",
+          "is_new": false
+        },
+        {
           "title": "Pubook Mobile 限時優惠",
           "subtitle": null,
           "period_text": "有效期限2026-12-13 ~ 2026-12-31",
           "url": "https://www.pubu.com.tw/campaign/event/content/629194",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "《懸案密碼1-8系列》12/31 版權到期，限時下架",
@@ -36,20 +50,6 @@
           "subtitle": null,
           "period_text": "有效期限2026-12-11 ~ 2026-12-31",
           "url": "https://pubu99select.my.canva.site/pubu2026xmas",
-          "is_new": false
-        },
-        {
-          "title": "我們的藍調時光",
-          "subtitle": null,
-          "period_text": "有效期限2026-12-11 ~ 2026-12-20",
-          "url": "https://www.pubu.com.tw/ebook/390170",
-          "is_new": false
-        },
-        {
-          "title": "雙12快閃優惠 全館3本75折起",
-          "subtitle": null,
-          "period_text": "有效期限2026-12-11 ~ 2026-12-13",
-          "url": "https://www.pubu.com.tw/",
           "is_new": false
         },
         {
@@ -296,11 +296,11 @@
           "is_new": false
         },
         {
-          "title": "12.11-12.13 快閃3天！",
-          "subtitle": "GOT創立30週年紀念寫真展7折",
+          "title": "《鄰座的黑川同學》單行本發售",
+          "subtitle": "12/21前 連載版 限時7折起",
           "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/GOT261211/10056",
-          "is_new": false
+          "url": "https://www.bookwalker.com.tw/serial/28842",
+          "is_new": true
         },
         {
           "title": "講談社冬季日文寫真展（第2彈）",
@@ -685,13 +685,6 @@
           "subtitle": "詩集散文 × 哲學心靈主題書展",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/BW261123heal",
-          "is_new": false
-        },
-        {
-          "title": "買動漫男性向暢銷書展",
-          "subtitle": "指定作品送書架、書卡",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/myacg20261123",
           "is_new": false
         },
         {
