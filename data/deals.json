@@ -1,9 +1,10 @@
 {
   "schema_version": 2,
   "parser_version": 4,
-  "updated_at": "2026-12-14T14:19+08:00",
+  "updated_at": "2026-12-15T20:34+08:00",
   "has_new_items": true,
   "new_platforms": [
+    "Pubu",
     "BookWalker"
   ],
   "platforms": [
@@ -17,6 +18,20 @@
       "http_status": 200,
       "error": null,
       "items": [
+        {
+          "title": "日出出版 絕版前最後促銷│單本8折",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-15 ~ 2026-12-30",
+          "url": "https://www.pubu.com.tw/campaign/event/sunrise-last1215",
+          "is_new": true
+        },
+        {
+          "title": "尖端男性寫真展│數位寫真79折",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-15 ~ 2026-12-24",
+          "url": "https://www.pubu.com.tw/campaign/event/spp-malephoto1215",
+          "is_new": true
+        },
         {
           "title": "天天都是會員日 4本79折起",
           "subtitle": null,
@@ -247,20 +262,6 @@
           "period_text": "有效期限2026-12-01 ~ 2027-01-11",
           "url": "https://www.pubu.com.tw/campaign/event/acmebook1201",
           "is_new": false
-        },
-        {
-          "title": "玉山社全書系展│單書88折",
-          "subtitle": null,
-          "period_text": "有效期限2026-12-01 ~ 2027-01-11",
-          "url": "https://www.pubu.com.tw/campaign/event/tipi1201",
-          "is_new": false
-        },
-        {
-          "title": "柿子文化全書系展單書88折、有聲書79折",
-          "subtitle": null,
-          "period_text": "有效期限2026-12-01 ~ 2027-01-31",
-          "url": "https://www.pubu.com.tw/campaign/event/persimmonbooks1201",
-          "is_new": false
         }
       ],
       "extra_links": [
@@ -289,6 +290,41 @@
           "is_new": false
         },
         {
+          "title": "尖端 男性寫真展",
+          "subtitle": "12.15-1.10 79折！",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/20261215_spp_photobooks/10086",
+          "is_new": true
+        },
+        {
+          "title": "ジーオーティー GOT 新刊上架",
+          "subtitle": "✨人氣女優寫真，等你來收藏✨",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/search?series_display=1&v=1179&order=sell_desc",
+          "is_new": true
+        },
+        {
+          "title": "プレステージ出版",
+          "subtitle": "日文寫真新刊上架❤️‍🔥",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/search?series_display=1&v=986&order=sell_desc",
+          "is_new": true
+        },
+        {
+          "title": "台灣角川12月輕小說主打星",
+          "subtitle": "領券限時77折",
+          "period_text": null,
+          "url": "https://cp.bookwalker.com.tw/event/2026/20261215_star7gds",
+          "is_new": true
+        },
+        {
+          "title": "12.15-1.14《五行親子教養》",
+          "subtitle": "上市首月單書85折、雙書82折！",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/Knowledge261215/10085?detail=1",
+          "is_new": true
+        },
+        {
           "title": "《奇蹟寄物商》系列套書上市",
           "subtitle": "12.12-1.11 單書88折、雙書85折",
           "period_text": null,
@@ -300,7 +336,7 @@
           "subtitle": "12/21前 連載版 限時7折起",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/serial/28842",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "講談社冬季日文寫真展（第2彈）",
