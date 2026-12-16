@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "parser_version": 4,
-  "updated_at": "2026-12-15T20:34+08:00",
+  "updated_at": "2026-12-16T15:40+08:00",
   "has_new_items": true,
   "new_platforms": [
     "Pubu",
@@ -19,17 +19,38 @@
       "error": null,
       "items": [
         {
+          "title": "華星冬季願望清單書展│單本88折",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-04 ~ 2027-02-28",
+          "url": "https://www.pubu.com.tw/campaign/event/millionstar202612",
+          "is_new": true
+        },
+        {
+          "title": "儲值 2 萬 5 送Pubook Mobile",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-16 ~ 2026-12-26",
+          "url": "https://www.pubu.com.tw/campaign/event/pubook",
+          "is_new": true
+        },
+        {
           "title": "日出出版 絕版前最後促銷│單本8折",
           "subtitle": null,
           "period_text": "有效期限2026-12-15 ~ 2026-12-30",
           "url": "https://www.pubu.com.tw/campaign/event/sunrise-last1215",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "尖端男性寫真展│數位寫真79折",
           "subtitle": null,
           "period_text": "有效期限2026-12-15 ~ 2026-12-24",
           "url": "https://www.pubu.com.tw/campaign/event/spp-malephoto1215",
+          "is_new": false
+        },
+        {
+          "title": "大雁新書上市首月85折",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-14 ~ 2027-01-13",
+          "url": "https://www.pubu.com.tw/campaign/event/andbooks1214",
           "is_new": true
         },
         {
@@ -248,20 +269,6 @@
           "period_text": "有效期限2026-12-01 ~ 2027-01-11",
           "url": "https://www.pubu.com.tw/campaign/event/bookzone1201",
           "is_new": false
-        },
-        {
-          "title": "皇冠文化全書系展│單本88折",
-          "subtitle": null,
-          "period_text": "有效期限2026-12-01 ~ 2027-01-11",
-          "url": "https://www.pubu.com.tw/campaign/event/crown1201",
-          "is_new": false
-        },
-        {
-          "title": "采實文化全書系展│85折起+1日99元",
-          "subtitle": null,
-          "period_text": "有效期限2026-12-01 ~ 2027-01-11",
-          "url": "https://www.pubu.com.tw/campaign/event/acmebook1201",
-          "is_new": false
         }
       ],
       "extra_links": [
@@ -283,6 +290,13 @@
       "error": null,
       "items": [
         {
+          "title": "12.16 只有一天！全館7折起",
+          "subtitle": "趁機清空願望清單！",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/leaderboard/month/index",
+          "is_new": true
+        },
+        {
           "title": "醫師休診中，冬季出遊去！",
           "subtitle": "參加測驗送優惠券&書架",
           "period_text": null,
@@ -290,39 +304,46 @@
           "is_new": false
         },
         {
+          "title": "猜猜這些動畫多久了！",
+          "subtitle": "12/16-1/15 玩就送優惠券&書架",
+          "period_text": null,
+          "url": "https://cp.bookwalker.com.tw/event/2026/20261216_animetimequiz",
+          "is_new": true
+        },
+        {
           "title": "尖端 男性寫真展",
           "subtitle": "12.15-1.10 79折！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/20261215_spp_photobooks/10086",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "ジーオーティー GOT 新刊上架",
           "subtitle": "✨人氣女優寫真，等你來收藏✨",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/search?series_display=1&v=1179&order=sell_desc",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "プレステージ出版",
           "subtitle": "日文寫真新刊上架❤️‍🔥",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/search?series_display=1&v=986&order=sell_desc",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "台灣角川12月輕小說主打星",
           "subtitle": "領券限時77折",
           "period_text": null,
           "url": "https://cp.bookwalker.com.tw/event/2026/20261215_star7gds",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "12.15-1.14《五行親子教養》",
           "subtitle": "上市首月單書85折、雙書82折！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/Knowledge261215/10085?detail=1",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "《奇蹟寄物商》系列套書上市",
@@ -675,13 +696,6 @@
           "is_new": false
         },
         {
-          "title": "悅文社精選同人誌75折！",
-          "subtitle": "11.25-12.15 限時優惠中",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/20261125_doujinsi",
-          "is_new": false
-        },
-        {
           "title": "11.25-12.23 MTEX AV寫真的寶庫",
           "subtitle": "上架紀念寫真展69折起！",
           "period_text": null,
@@ -749,13 +763,6 @@
           "subtitle": "異種科幻毒瘤30年評論與類型記憶",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/product/313512",
-          "is_new": false
-        },
-        {
-          "title": "歡迎來到B☆W漫畫喫茶店",
-          "subtitle": "11/15-12/15 玩就送優惠券&獨家贈品",
-          "period_text": null,
-          "url": "https://cp.bookwalker.com.tw/event/2026/20261115_bwmangacafe",
           "is_new": false
         },
         {
