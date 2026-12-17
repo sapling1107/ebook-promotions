@@ -1,9 +1,12 @@
 {
   "schema_version": 2,
   "parser_version": 4,
-  "updated_at": "2026-12-17T06:59+08:00",
-  "has_new_items": false,
-  "new_platforms": [],
+  "updated_at": "2026-12-18T04:29+08:00",
+  "has_new_items": true,
+  "new_platforms": [
+    "Pubu",
+    "BookWalker"
+  ],
   "platforms": [
     {
       "platform": "Pubu",
@@ -15,6 +18,27 @@
       "http_status": 200,
       "error": null,
       "items": [
+        {
+          "title": "畫什麼都可以！繪畫技法書展│楓書坊單書88折",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-18 ~ 2027-01-18",
+          "url": "https://www.pubu.com.tw/campaign/event/maplebook1218b1",
+          "is_new": true
+        },
+        {
+          "title": "從零開始的知識探索之旅│楓書坊單書85折",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-18 ~ 2027-01-18",
+          "url": "https://www.pubu.com.tw/campaign/event/maplebook1218b3",
+          "is_new": true
+        },
+        {
+          "title": "保健書展│楓書坊單書85折",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-18 ~ 2027-01-18",
+          "url": "https://www.pubu.com.tw/campaign/event/maplebook1218b2",
+          "is_new": true
+        },
         {
           "title": "華星冬季願望清單書展│單本88折",
           "subtitle": null,
@@ -245,27 +269,6 @@
           "period_text": "有效期限2026-12-01 ~ 2027-01-11",
           "url": "https://www.pubu.com.tw/campaign/event/domainpub1201",
           "is_new": false
-        },
-        {
-          "title": "逗點文創16周年慶全書系展│單書88折",
-          "subtitle": null,
-          "period_text": "有效期限2026-12-01 ~ 2027-01-11",
-          "url": "https://www.pubu.com.tw/campaign/event/commabooks1201",
-          "is_new": false
-        },
-        {
-          "title": "心靈工坊全書系展│82/85折+1日99",
-          "subtitle": null,
-          "period_text": "有效期限2026-12-01 ~ 2027-01-11",
-          "url": "https://www.pubu.com.tw/campaign/event/psygarden1201",
-          "is_new": false
-        },
-        {
-          "title": "天下文化全書系展│單本88折",
-          "subtitle": null,
-          "period_text": "有效期限2026-12-01 ~ 2027-01-11",
-          "url": "https://www.pubu.com.tw/campaign/event/bookzone1201",
-          "is_new": false
         }
       ],
       "extra_links": [
@@ -292,6 +295,13 @@
           "period_text": null,
           "url": "https://cp.bookwalker.com.tw/event/2026/20261207_drlifesucks_wintertrip",
           "is_new": false
+        },
+        {
+          "title": "2026冬季原創同人展79折起",
+          "subtitle": "還有多本首賣、限定贈品！",
+          "period_text": null,
+          "url": "https://cp.bookwalker.com.tw/event/2026/20261218_original",
+          "is_new": true
         },
         {
           "title": "猜猜這些動畫多久了！",
