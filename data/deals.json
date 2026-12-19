@@ -1,10 +1,9 @@
 {
   "schema_version": 2,
   "parser_version": 4,
-  "updated_at": "2026-12-19T04:27+08:00",
+  "updated_at": "2026-12-20T03:44+08:00",
   "has_new_items": true,
   "new_platforms": [
-    "Pubu",
     "BookWalker"
   ],
   "platforms": [
@@ -44,21 +43,21 @@
           "subtitle": null,
           "period_text": "有效期限2026-12-18 ~ 2027-01-17",
           "url": "https://www.pubu.com.tw/ebook/718336",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "第一次學量價關係就賺千萬",
           "subtitle": null,
           "period_text": "有效期限2026-12-18 ~ 2027-01-17",
           "url": "https://www.pubu.com.tw/ebook/718334",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "我如何用量價K線賺一億",
           "subtitle": null,
           "period_text": "有效期限2026-12-18 ~ 2027-01-17",
           "url": "https://www.pubu.com.tw/ebook/718330",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "華星冬季願望清單書展│單本88折",
@@ -290,6 +289,13 @@
       "error": null,
       "items": [
         {
+          "title": "全館82折 ✩ 點數15~20倍",
+          "subtitle": "滿額500元輸入優惠碼現折50元！",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/BW261220",
+          "is_new": true
+        },
+        {
           "title": "醫師休診中，冬季出遊去！",
           "subtitle": "參加測驗送優惠券&書架",
           "period_text": null,
@@ -301,6 +307,20 @@
           "subtitle": "延伸書展單書88折、雙書85折",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/marcopolo_261219",
+          "is_new": false
+        },
+        {
+          "title": "買動漫2026年12月新刊",
+          "subtitle": "精選作品送書架、書卡",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/myacg20261220/10126",
+          "is_new": true
+        },
+        {
+          "title": "台灣角川：經典小說作品展",
+          "subtitle": "單本75折、指定集數79元",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/kadokawa20261220E/10125?series_display=1",
           "is_new": true
         },
         {
