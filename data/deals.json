@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "parser_version": 4,
-  "updated_at": "2026-12-20T03:44+08:00",
+  "updated_at": "2026-12-21T03:57+08:00",
   "has_new_items": true,
   "new_platforms": [
     "BookWalker"
@@ -293,7 +293,7 @@
           "subtitle": "滿額500元輸入優惠碼現折50元！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/BW261220",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "醫師休診中，冬季出遊去！",
@@ -310,18 +310,32 @@
           "is_new": false
         },
         {
+          "title": "楊承勳：走了一個少年之後",
+          "subtitle": "他的世界，永遠靜止在十五歲。",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/product/316826",
+          "is_new": true
+        },
+        {
+          "title": "12.21-12.31 集英社聖誕迎新年",
+          "subtitle": "人氣日文寫真7折❤️‍🔥",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/Shueisha261221/10127",
+          "is_new": true
+        },
+        {
           "title": "買動漫2026年12月新刊",
           "subtitle": "精選作品送書架、書卡",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/myacg20261220/10126",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "台灣角川：經典小說作品展",
           "subtitle": "單本75折、指定集數79元",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/kadokawa20261220E/10125?series_display=1",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "2026冬季原創同人展79折起",
@@ -674,13 +688,6 @@
           "is_new": false
         },
         {
-          "title": "《覺知你已死亡》新書上市88折",
-          "subtitle": "去活著，也死去──且不留遺憾",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/product/314383",
-          "is_new": false
-        },
-        {
           "title": "《錯置的靈魂》新書上市",
           "subtitle": "不正常戀愛與非常規命案",
           "period_text": null,
@@ -758,24 +765,10 @@
           "is_new": false
         },
         {
-          "title": "療癒提案：給生活一點新靈感",
-          "subtitle": "詩集散文 × 哲學心靈主題書展",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/BW261123heal",
-          "is_new": false
-        },
-        {
           "title": "11.19-12.31《無所畏懼》",
           "subtitle": "勵志書展單本88折、二本85折",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/gobooks_20261119",
-          "is_new": false
-        },
-        {
-          "title": "劇場版 來自深淵 覺醒的神祕",
-          "subtitle": "多項優惠立即前往",
-          "period_text": null,
-          "url": "https://cp.bookwalker.com.tw/event/2026/20261109_madeinabyssmovie",
           "is_new": false
         },
         {
@@ -797,13 +790,6 @@
           "subtitle": "特價最低99元！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/cite_202612",
-          "is_new": false
-        },
-        {
-          "title": "姐拿的才不是苦命劇本！",
-          "subtitle": "10.23-12.20 新月文化愛情小說展",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/crescent_2026romance",
           "is_new": false
         },
         {
