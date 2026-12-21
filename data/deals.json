@@ -1,9 +1,10 @@
 {
   "schema_version": 2,
   "parser_version": 4,
-  "updated_at": "2026-12-21T03:57+08:00",
+  "updated_at": "2026-12-22T06:57+08:00",
   "has_new_items": true,
   "new_platforms": [
+    "Pubu",
     "BookWalker"
   ],
   "platforms": [
@@ -17,6 +18,13 @@
       "http_status": 200,
       "error": null,
       "items": [
+        {
+          "title": "2027《這本推理小說了不起！》榜單揭曉",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-21 ~ 2027-01-31",
+          "url": "https://www.pubu.com.tw/campaign/event/2027konomys",
+          "is_new": true
+        },
         {
           "title": "畫什麼都可以！繪畫技法書展│楓書坊單書88折",
           "subtitle": null,
@@ -261,13 +269,6 @@
           "period_text": "有效期限2026-12-02 ~ 2027-01-02",
           "url": "https://www.pubu.com.tw/campaign/event/gaeabooks202612A",
           "is_new": false
-        },
-        {
-          "title": "把股東信再讀一遍：巴菲特與蒙格書展",
-          "subtitle": null,
-          "period_text": "有效期限2026-12-02 ~ 2026-12-31",
-          "url": "https://www.pubu.com.tw/campaign/event/buffett1202",
-          "is_new": false
         }
       ],
       "extra_links": [
@@ -289,18 +290,25 @@
       "error": null,
       "items": [
         {
-          "title": "全館82折 ✩ 點數15~20倍",
-          "subtitle": "滿額500元輸入優惠碼現折50元！",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/BW261220",
-          "is_new": false
-        },
-        {
           "title": "醫師休診中，冬季出遊去！",
           "subtitle": "參加測驗送優惠券&書架",
           "period_text": null,
           "url": "https://cp.bookwalker.com.tw/event/2026/20261207_drlifesucks_wintertrip",
           "is_new": false
+        },
+        {
+          "title": "扶桑社：日文寫真新刊上架",
+          "subtitle": "天羽希純、花咲楓香等♥立即收藏",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/search?v=690&order=sell_desc",
+          "is_new": true
+        },
+        {
+          "title": "上海角川青羽《跛子》",
+          "subtitle": "全新BL廣播劇｜現正熱播中",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/search?series=44135",
+          "is_new": true
         },
         {
           "title": "《怒河盡頭》新書上市88折",
@@ -314,14 +322,14 @@
           "subtitle": "他的世界，永遠靜止在十五歲。",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/product/316826",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "12.21-12.31 集英社聖誕迎新年",
           "subtitle": "人氣日文寫真7折❤️‍🔥",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/Shueisha261221/10127",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "買動漫2026年12月新刊",
@@ -391,13 +399,6 @@
           "subtitle": "12.12-1.11 單書88折、雙書85折",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/marcopolo_261212",
-          "is_new": false
-        },
-        {
-          "title": "《鄰座的黑川同學》單行本發售",
-          "subtitle": "12/21前 連載版 限時7折起",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/serial/28842",
           "is_new": false
         },
         {
@@ -741,13 +742,6 @@
           "subtitle": "天然呆後輩×傲嬌美男",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/product/314294",
-          "is_new": false
-        },
-        {
-          "title": "楓書坊【擺脫負擔，放鬆身心靈！】",
-          "subtitle": "11.21-12.21 單書85折、雙書8折",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/maplebook1121",
           "is_new": false
         },
         {
