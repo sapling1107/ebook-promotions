@@ -1,12 +1,9 @@
 {
   "schema_version": 2,
   "parser_version": 4,
-  "updated_at": "2026-12-25T05:14+08:00",
-  "has_new_items": true,
-  "new_platforms": [
-    "Pubu",
-    "BookWalker"
-  ],
+  "updated_at": "2026-12-26T05:15+08:00",
+  "has_new_items": false,
+  "new_platforms": [],
   "platforms": [
     {
       "platform": "Pubu",
@@ -23,14 +20,14 @@
           "subtitle": null,
           "period_text": "有效期限2026-12-25 ~ 2027-01-25",
           "url": "https://www.pubu.com.tw/campaign/event/maplebook1225a1",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "次元交會⚔️12月熱門動畫化原作展",
           "subtitle": null,
           "period_text": "有效期限2026-12-25 ~ 2027-01-14",
           "url": "https://www.pubu.com.tw/campaign/event/kadokawa1225",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "聖誕快閃優惠 全館3本最低75折",
@@ -44,7 +41,7 @@
           "subtitle": null,
           "period_text": "有效期限2026-12-24 ~ 2027-01-24",
           "url": "https://www.pubu.com.tw/campaign/event/linking1224",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "報導者事件簿006 新書上市│單書88折",
@@ -294,7 +291,7 @@
           "subtitle": "活動頁領券✨滿額結帳最划算！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/BWXmas261225",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "2026 B☆W 年度觀察報告",
@@ -315,28 +312,28 @@
           "subtitle": "2/28前特價最低99元！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/cite_202702",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "12.25-1.7 講談社寫真展（第4彈）",
           "subtitle": "歡慶聖誕迎新年7折起🔥",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/kodansha20261225",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "12.25-1.7 KADOKAWA寫真展7折",
           "subtitle": "📸 人氣寫真等你珍藏收藏！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/KADOKAWAJP271225/10145",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "12/31前 寫給青春的最終章",
           "subtitle": "禾馬文化版權到期全書系展79折",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/homerpublishing2026",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "華星娛樂冬季書展",
@@ -378,20 +375,13 @@
           "subtitle": "選書85折",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/kadokawa20261225/10146?series_display=1",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "上海角川青羽《鎖帝翎》",
           "subtitle": "全新BL廣播劇｜現正熱播中",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/search?series=44170",
-          "is_new": false
-        },
-        {
-          "title": "12.24-12.25 講談社日文寫真展",
-          "subtitle": "🎄聖誕限時優惠7折🎄",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/kodansha20261224/10078",
           "is_new": false
         },
         {
@@ -784,13 +774,6 @@
           "subtitle": null,
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/product/314437",
-          "is_new": false
-        },
-        {
-          "title": "《巴黎時間》新書上市85折",
-          "subtitle": "讓每天都有自己的從容與講究",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/product/314390",
           "is_new": false
         },
         {
