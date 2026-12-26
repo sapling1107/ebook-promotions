@@ -1,9 +1,11 @@
 {
   "schema_version": 2,
   "parser_version": 4,
-  "updated_at": "2026-12-26T05:15+08:00",
-  "has_new_items": false,
-  "new_platforms": [],
+  "updated_at": "2026-12-27T04:03+08:00",
+  "has_new_items": true,
+  "new_platforms": [
+    "Pubu"
+  ],
   "platforms": [
     {
       "platform": "Pubu",
@@ -15,6 +17,13 @@
       "http_status": 200,
       "error": null,
       "items": [
+        {
+          "title": "熱銷條漫 滑著滑著就入坑了",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-26 ~ 2027-01-31",
+          "url": "https://www.pubu.com.tw/ebook-category/mangas-69?EPUBSC=on&isNewFilter=true",
+          "is_new": true
+        },
         {
           "title": "你為什麼而學？│楓書坊單書88折",
           "subtitle": null,
@@ -139,13 +148,6 @@
           "subtitle": null,
           "period_text": "有效期限2026-12-04 ~ 2027-02-28",
           "url": "https://www.pubu.com.tw/campaign/event/millionstar202612",
-          "is_new": false
-        },
-        {
-          "title": "儲值 2 萬 5 送Pubook Mobile",
-          "subtitle": null,
-          "period_text": "有效期限2026-12-16 ~ 2026-12-26",
-          "url": "https://www.pubu.com.tw/campaign/event/pubook",
           "is_new": false
         },
         {
