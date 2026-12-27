@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
   "parser_version": 4,
-  "updated_at": "2026-12-27T04:03+08:00",
+  "updated_at": "2026-12-28T04:33+08:00",
   "has_new_items": true,
   "new_platforms": [
-    "Pubu"
+    "BookWalker"
   ],
   "platforms": [
     {
@@ -18,11 +18,18 @@
       "error": null,
       "items": [
         {
+          "title": "天天都是會員日 4本79折起",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-28 ~ 2027-12-31",
+          "url": "https://www.pubu.com.tw/",
+          "is_new": false
+        },
+        {
           "title": "熱銷條漫 滑著滑著就入坑了",
           "subtitle": null,
           "period_text": "有效期限2026-12-26 ~ 2027-01-31",
           "url": "https://www.pubu.com.tw/ebook-category/mangas-69?EPUBSC=on&isNewFilter=true",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "你為什麼而學？│楓書坊單書88折",
@@ -36,13 +43,6 @@
           "subtitle": null,
           "period_text": "有效期限2026-12-25 ~ 2027-01-14",
           "url": "https://www.pubu.com.tw/campaign/event/kadokawa1225",
-          "is_new": false
-        },
-        {
-          "title": "聖誕快閃優惠 全館3本最低75折",
-          "subtitle": null,
-          "period_text": "有效期限2026-12-24 ~ 2026-12-27",
-          "url": "https://www.pubu.com.tw/",
           "is_new": false
         },
         {
@@ -289,13 +289,6 @@
       "error": null,
       "items": [
         {
-          "title": "🎅聖誕驚喜！全館最低65折",
-          "subtitle": "活動頁領券✨滿額結帳最划算！",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/BWXmas261225",
-          "is_new": false
-        },
-        {
           "title": "2026 B☆W 年度觀察報告",
           "subtitle": "看看你的閱讀豆是哪一隻？",
           "period_text": null,
@@ -315,6 +308,13 @@
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/cite_202702",
           "is_new": false
+        },
+        {
+          "title": "12.28-1.17 アイロゴス日文寫真",
+          "subtitle": "年末＆新春 BIG SALE 5 折起🌟",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/iLogos261228/10116",
+          "is_new": true
         },
         {
           "title": "12.25-1.7 講談社寫真展（第4彈）",
@@ -569,13 +569,6 @@
           "is_new": false
         },
         {
-          "title": "《深秋入冬-ABO-》第二季回歸",
-          "subtitle": "12.7-12.27 買再送書卡！",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/20261207_gui/9969?detail=1&series_display=1",
-          "is_new": false
-        },
-        {
           "title": "《華頓商學院的高效談判學》",
           "subtitle": "12.7-1.6 單書88折、雙書85折",
           "period_text": null,
@@ -755,27 +748,6 @@
           "subtitle": "金漫獎年度漫畫獎續集上市！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/product/314517",
-          "is_new": false
-        },
-        {
-          "title": "《錯置的靈魂》新書上市",
-          "subtitle": "不正常戀愛與非常規命案",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/product/314436",
-          "is_new": false
-        },
-        {
-          "title": "《萬節不復》系列新書上市",
-          "subtitle": "別人過節，他們過劫！",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/search?series=14289",
-          "is_new": false
-        },
-        {
-          "title": "《我在唐朝等嫁人》新書上市",
-          "subtitle": null,
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/product/314437",
           "is_new": false
         },
         {
