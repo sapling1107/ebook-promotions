@@ -1,9 +1,10 @@
 {
   "schema_version": 2,
   "parser_version": 4,
-  "updated_at": "2026-12-28T04:33+08:00",
+  "updated_at": "2026-12-29T08:35+08:00",
   "has_new_items": true,
   "new_platforms": [
+    "Pubu",
     "BookWalker"
   ],
   "platforms": [
@@ -23,6 +24,27 @@
           "period_text": "有效期限2026-12-28 ~ 2027-12-31",
           "url": "https://www.pubu.com.tw/",
           "is_new": false
+        },
+        {
+          "title": "會員須知 重要公告",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-28 ~ 2027-01-31",
+          "url": "https://www.pubu.com.tw/news/7161",
+          "is_new": true
+        },
+        {
+          "title": "積木《白菇記》延伸書展｜單本88折、兩本85折",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-28 ~ 2027-01-27",
+          "url": "https://www.pubu.com.tw/campaign/event/CubeZests1228",
+          "is_new": true
+        },
+        {
+          "title": "儲值 5 萬送 Pubook 2 Pro",
+          "subtitle": null,
+          "period_text": "有效期限2026-12-28 ~ 2027-01-06",
+          "url": "https://www.pubu.com.tw/campaign/event/pubook",
+          "is_new": true
         },
         {
           "title": "熱銷條漫 滑著滑著就入坑了",
@@ -247,27 +269,6 @@
           "period_text": "有效期限2026-12-09 ~ 2027-02-09",
           "url": "https://www.pubu.com.tw/campaign/event/udn20261209",
           "is_new": false
-        },
-        {
-          "title": "CircleChange偶像寫真展6折",
-          "subtitle": null,
-          "period_text": "有效期限2026-12-08 ~ 2027-03-08",
-          "url": "https://www.pubu.com.tw/campaign/event/circlechange1208",
-          "is_new": false
-        },
-        {
-          "title": "尖端2026數位藍月祭│BL書系79折",
-          "subtitle": null,
-          "period_text": "有效期限2026-12-07 ~ 2027-01-03",
-          "url": "https://www.pubu.com.tw/campaign/event/spp-bluemoon2026",
-          "is_new": false
-        },
-        {
-          "title": "皇冠12月第二波新書88折－《蒼蠅法則》",
-          "subtitle": null,
-          "period_text": "有效期限2026-12-07 ~ 2026-12-31",
-          "url": "https://www.pubu.com.tw/ebook/713827",
-          "is_new": false
         }
       ],
       "extra_links": [
@@ -289,6 +290,13 @@
       "error": null,
       "items": [
         {
+          "title": "12/29 東立精選一日6折",
+          "subtitle": "把握2026年最後一撥",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/event/tongli_20261229",
+          "is_new": true
+        },
+        {
           "title": "2026 B☆W 年度觀察報告",
           "subtitle": "看看你的閱讀豆是哪一隻？",
           "period_text": null,
@@ -303,6 +311,20 @@
           "is_new": false
         },
         {
+          "title": "B☆W x HyRead",
+          "subtitle": "限量優惠券兌換中！",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/gift/4145",
+          "is_new": true
+        },
+        {
+          "title": "上海角川青羽《折春威》",
+          "subtitle": "全新BL廣播劇｜現正熱播中",
+          "period_text": null,
+          "url": "https://www.bookwalker.com.tw/search?series=44222",
+          "is_new": true
+        },
+        {
           "title": "城邦2月版權到期書展",
           "subtitle": "2/28前特價最低99元！",
           "period_text": null,
@@ -314,7 +336,7 @@
           "subtitle": "年末＆新春 BIG SALE 5 折起🌟",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/iLogos261228/10116",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "12.25-1.7 講談社寫真展（第4彈）",
@@ -611,13 +633,6 @@
           "is_new": false
         },
         {
-          "title": "12.4-12.28 暮想出版 X 渡邊傳媒",
-          "subtitle": "二次元 vs 三次元的無碼對決❤️",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/Ecchiya261204",
-          "is_new": false
-        },
-        {
           "title": "台灣女神「雨波」寫真新刊上架",
           "subtitle": "百變造型一次收藏❤️‍🔥",
           "period_text": null,
@@ -713,13 +728,6 @@
           "subtitle": "全書系單書88折！",
           "period_text": null,
           "url": "https://www.bookwalker.com.tw/event/comma261201",
-          "is_new": false
-        },
-        {
-          "title": "《設計師一定要懂的基礎印刷學》",
-          "subtitle": "11.28-12.28 單書88折，雙書85折",
-          "period_text": null,
-          "url": "https://www.bookwalker.com.tw/event/cubepress_261128",
           "is_new": false
         },
         {
